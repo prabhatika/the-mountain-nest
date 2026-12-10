@@ -1,0 +1,1010 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="robots" content="noindex">
+    <title>Our Story | The Mountain Nest</title>
+
+    <meta name="description"
+        content="Discover the story, philosophy and warm hospitality behind The Mountain Nest Homestay.">
+    
+<!-- Open Graph Metadata -->
+<meta property="og:title" content="Our Story | The Mountain Nest">
+<meta property="og:description" content="Discover the story behind The Mountain Nest, a cozy mountain homestay created for peaceful escapes and memorable experiences in the hills.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Page-specific styling -->
+    <style>
+        /* =================================
+           OUR STORY PAGE
+        ================================= */
+
+        .story-hero {
+            min-height: 430px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(rgba(32, 23, 17, 0.58), rgba(32, 23, 17, 0.68)),
+                url("image/03_Our_Story_Interior.jpg") center/cover no-repeat;
+            text-align: center;
+            color: #F8F1E7;
+        }
+
+        .story-hero-content {
+            width: 100%;
+            padding: 90px 20px;
+        }
+
+        .story-hero-content .eyebrow {
+            color: #E9D9C3;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 18px;
+            display: block;
+        }
+
+        .story-hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(42px, 6vw, 68px);
+            margin-bottom: 18px;
+            color: #F8F1E7;
+        }
+
+        .story-hero-content p {
+            max-width: 650px;
+            margin: auto;
+            color: #F0E3D0;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .story-breadcrumb {
+            background: #2B211B;
+            padding: 15px 0;
+            color: #E9D9C3;
+            font-size: 13px;
+        }
+
+        .story-breadcrumb a {
+            color: #C5A46D;
+            text-decoration: none;
+        }
+
+        .story-section {
+            padding: 90px 0;
+        }
+
+        .story-intro {
+            background: #E8D8C2;
+        }
+
+        .story-intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .story-image-wrap {
+            position: relative;
+        }
+
+        .story-image-wrap img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            display: block;
+            border: 8px solid #F0E3D0;
+            box-shadow: 0 15px 35px rgba(43, 33, 27, 0.16);
+        }
+
+        .story-image-caption {
+            position: absolute;
+            bottom: 22px;
+            left: 22px;
+            background: rgba(43, 33, 27, 0.88);
+            color: #F8F1E7;
+            padding: 12px 18px;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        .story-text .section-subtitle {
+            color: #8A6749;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 14px;
+        }
+
+        .story-text h2 {
+            font-family: 'Playfair Display', serif;
+            color: #382820;
+            font-size: clamp(30px, 4vw, 43px);
+            line-height: 1.25;
+            margin-bottom: 22px;
+        }
+
+        .story-text p {
+            color: #604637;
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 17px;
+        }
+
+        .story-signature {
+            color: #8A6749;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 20px;
+            margin-top: 25px;
+        }
+
+        /* PHILOSOPHY */
+
+        .philosophy-section {
+            background: #2B211B;
+            color: #F8F1E7;
+            text-align: center;
+        }
+
+        .philosophy-heading {
+            max-width: 720px;
+            margin: 0 auto 55px;
+        }
+
+        .philosophy-heading .section-subtitle {
+            color: #C5A46D;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        .philosophy-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 44px);
+            color: #F8F1E7;
+            margin: 15px 0;
+        }
+
+        .philosophy-heading p {
+            color: #D8C5AE;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .philosophy-card {
+            padding: 35px 25px;
+            background: #382820;
+            border: 1px solid rgba(197, 164, 109, 0.25);
+        }
+
+        .philosophy-icon {
+            font-size: 35px;
+            margin-bottom: 18px;
+            display: block;
+        }
+
+        .philosophy-card h3 {
+            font-family: 'Playfair Display', serif;
+            color: #E9D9C3;
+            font-size: 22px;
+            margin-bottom: 14px;
+        }
+
+        .philosophy-card p {
+            color: #D8C5AE;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        /* WHAT MAKES US SPECIAL */
+
+        .special-section {
+            background: #DDC7A9;
+        }
+
+        .special-heading {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 45px;
+        }
+
+        .special-heading span {
+            color: #8A6749;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .special-heading h2 {
+            font-family: 'Playfair Display', serif;
+            color: #382820;
+            font-size: clamp(30px, 4vw, 43px);
+            margin: 14px 0;
+        }
+
+        .special-heading p {
+            color: #604637;
+            line-height: 1.8;
+        }
+
+        .special-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .special-item {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 25px;
+            background: #F0E3D0;
+            border: 1px solid rgba(96, 70, 55, 0.12);
+        }
+
+        .special-item .special-icon {
+            font-size: 27px;
+            flex-shrink: 0;
+        }
+
+        .special-item h3 {
+            font-family: 'Playfair Display', serif;
+            color: #382820;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .special-item p {
+            color: #604637;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* SURROUNDINGS */
+
+        .surroundings-section {
+            background: #E8D8C2;
+        }
+
+        .surroundings-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .surroundings-image img {
+            width: 100%;
+            height: 440px;
+            object-fit: cover;
+            display: block;
+            border: 8px solid #F0E3D0;
+            box-shadow: 0 15px 35px rgba(43, 33, 27, 0.14);
+        }
+
+        .surroundings-points {
+            margin-top: 25px;
+        }
+
+        .surroundings-point {
+            display: flex;
+            gap: 13px;
+            align-items: flex-start;
+            margin-bottom: 17px;
+        }
+
+        .surroundings-point span {
+            color: #A17C5C;
+            font-size: 20px;
+        }
+
+        .surroundings-point p {
+            color: #604637;
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* STORY CTA */
+
+        .story-cta {
+            position: relative;
+            padding: 90px 20px;
+            text-align: center;
+            color: #F8F1E7;
+            background:
+                linear-gradient(rgba(32, 23, 17, 0.72), rgba(32, 23, 17, 0.76)),
+                url("image/15_Sunset_View.jpg") center/cover no-repeat;
+        }
+
+        .story-cta-content {
+            max-width: 720px;
+            margin: auto;
+        }
+
+        .story-cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 45px);
+            color: #F8F1E7;
+            margin-bottom: 18px;
+        }
+
+        .story-cta p {
+            color: #E9D9C3;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .story-cta .btn {
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .story-intro-grid,
+            .surroundings-grid {
+                gap: 35px;
+            }
+
+            .story-image-wrap img {
+                height: 420px;
+            }
+
+            .philosophy-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 700px) {
+
+            .story-hero {
+                min-height: 360px;
+            }
+
+            .story-section {
+                padding: 65px 0;
+            }
+
+            .story-intro-grid,
+            .surroundings-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .story-image-wrap img,
+            .surroundings-image img {
+                height: 330px;
+            }
+
+            .philosophy-grid,
+            .special-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .philosophy-heading {
+                margin-bottom: 35px;
+            }
+
+            .story-cta {
+                padding: 70px 20px;
+            }
+        }
+
+        @media (max-width: 400px) {
+
+            .story-hero-content {
+                padding: 70px 15px;
+            }
+
+            .story-hero-content p {
+                font-size: 15px;
+            }
+
+            .story-image-wrap img,
+            .surroundings-image img {
+                height: 270px;
+            }
+
+            .special-item {
+                padding: 20px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+           
+<!-- Logo -->
+<a href="index.html" class="logo" aria-label="The Mountain Nest home">
+
+    <span class="logo-icon">⌂</span>
+
+    <span class="logo-text">
+        <strong>The Mountain Nest</strong>
+        <small>HOMESTAY IN THE HILLS</small>
+    </span>
+
+</a>
+
+            <!-- MOBILE MENU BUTTON -->
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <!-- NAVIGATION -->
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html" class="nav-link">Home</a>
+
+                <!-- ABOUT DROPDOWN -->
+                <div class="nav-dropdown">
+
+                    <button class="dropdown-toggle"
+                            id="aboutToggle"
+                            aria-expanded="false">
+                        About <span>⌄</span>
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <a href="about.html#our-story">
+                            Our Story
+                        </a>
+
+                        <a href="rooms.html">
+                            Rooms
+                        </a>
+
+                        <a href="gallery.html">
+                            Gallery
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <a href="experiences.html" class="nav-link">
+                    Experiences
+                </a>
+
+                <a href="booking.html" class="nav-link">
+                    Booking
+                </a>
+
+                <a href="contact.html" class="nav-link">
+                    Contact
+                </a>
+
+                <a href="booking.html" class="btn header-book-btn">
+                    Book Your Stay
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+        <!-- STORY HERO -->
+
+        <section class="story-hero" id="our-story">
+
+            <div class="container story-hero-content">
+
+                <span class="eyebrow">
+                    ✦ Welcome to Our World
+                </span>
+
+                <h1>Our Story</h1>
+
+                <p>
+                    More than just a place to stay, The Mountain Nest
+                    is a little corner of the hills where warmth,
+                    simplicity and nature come together.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BREADCRUMB -->
+
+        <div class="story-breadcrumb">
+
+            <div class="container">
+
+                <a href="index.html">Home</a>
+                <span> / </span>
+                <span>Our Story</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- HOW IT ALL BEGAN -->
+
+        <section class="story-section story-intro">
+
+            <div class="container story-intro-grid">
+
+                <div class="story-image-wrap">
+
+                    <img
+                        src="image/03_Our_Story_Interior.jpg"
+                        alt="Warm and cozy interior of The Mountain Nest">
+
+                    <div class="story-image-caption">
+                        A place that feels like home
+                    </div>
+
+                </div>
+
+
+                <div class="story-text">
+
+                    <span class="section-subtitle">
+                        How It All Began
+                    </span>
+
+                    <h2>A Little Dream Among the Mountains</h2>
+
+                    <p>
+                        The Mountain Nest began with a simple dream:
+                        to create a peaceful place where people could
+                        slow down, reconnect with nature and feel at home
+                        away from home.
+                    </p>
+
+                    <p>
+                        Inspired by the quiet beauty of the hills,
+                        the fresh mountain air and the warmth of
+                        traditional hospitality, we imagined a stay
+                        that would feel personal, comfortable and special.
+                    </p>
+
+                    <p>
+                        We believe that a memorable journey is not only
+                        about the places you visit. It is also about
+                        the little moments, the people you meet and
+                        the feeling you carry back with you.
+                    </p>
+
+                    <div class="story-signature">
+                        The Mountain Nest
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUR PHILOSOPHY -->
+
+        <section class="story-section philosophy-section">
+
+            <div class="container">
+
+                <div class="philosophy-heading">
+
+                    <span class="section-subtitle">
+                        What We Believe
+                    </span>
+
+                    <h2>Our Philosophy</h2>
+
+                    <p>
+                        We believe the best stays are built around
+                        simple comforts, genuine warmth and meaningful
+                        experiences.
+                    </p>
+
+                </div>
+
+
+                <div class="philosophy-grid">
+
+                    <div class="philosophy-card">
+
+                        <span class="philosophy-icon">♡</span>
+
+                        <h3>Warm Hospitality</h3>
+
+                        <p>
+                            Every guest deserves to feel welcomed,
+                            cared for and comfortable, just like
+                            being at home.
+                        </p>
+
+                    </div>
+
+
+                    <div class="philosophy-card">
+
+                        <span class="philosophy-icon">🌿</span>
+
+                        <h3>Closer to Nature</h3>
+
+                        <p>
+                            We value the beauty of our surroundings
+                            and encourage guests to enjoy the peaceful
+                            rhythm of nature.
+                        </p>
+
+                    </div>
+
+
+                    <div class="philosophy-card">
+
+                        <span class="philosophy-icon">☕</span>
+
+                        <h3>Simple Pleasures</h3>
+
+                        <p>
+                            A warm cup of tea, a beautiful view and
+                            a quiet evening can make the simplest
+                            moments unforgettable.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHAT MAKES US SPECIAL -->
+
+        <section class="story-section special-section">
+
+            <div class="container">
+
+                <div class="special-heading">
+
+                    <span>Why Stay With Us</span>
+
+                    <h2>What Makes Us Special</h2>
+
+                    <p>
+                        Thoughtful little details and a relaxed
+                        atmosphere make every stay feel a little
+                        more meaningful.
+                    </p>
+
+                </div>
+
+
+                <div class="special-grid">
+
+                    <div class="special-item">
+
+                        <span class="special-icon">🏡</span>
+
+                        <div>
+                            <h3>Cozy Accommodation</h3>
+
+                            <p>
+                                Comfortable rooms designed to offer
+                                a peaceful and relaxing stay.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="special-item">
+
+                        <span class="special-icon">🍲</span>
+
+                        <div>
+                            <h3>Homely Food</h3>
+
+                            <p>
+                                Enjoy the comfort of simple,
+                                delicious home-style meals.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="special-item">
+
+                        <span class="special-icon">⛰</span>
+
+                        <div>
+                            <h3>Beautiful Surroundings</h3>
+
+                            <p>
+                                Discover scenic views, fresh air
+                                and the peaceful charm of the hills.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="special-item">
+
+                        <span class="special-icon">🤝</span>
+
+                        <div>
+                            <h3>Personal Attention</h3>
+
+                            <p>
+                                We believe in thoughtful hospitality
+                                and making every guest feel valued.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUR SURROUNDINGS -->
+
+        <section class="story-section surroundings-section">
+
+            <div class="container surroundings-grid">
+
+                <div class="story-text">
+
+                    <span class="section-subtitle">
+                        Beyond Your Stay
+                    </span>
+
+                    <h2>Find Your Peace in Nature</h2>
+
+                    <p>
+                        The beauty of a mountain escape lies in
+                        experiencing life at a slower pace.
+                        Step outside, take a deep breath and
+                        let the surroundings become part of your journey.
+                    </p>
+
+                    <p>
+                        From quiet nature walks to local discoveries,
+                        there are many little experiences waiting
+                        to make your stay memorable.
+                    </p>
+
+
+                    <div class="surroundings-points">
+
+                        <div class="surroundings-point">
+
+                            <span>✦</span>
+
+                            <p>
+                                Peaceful mountain landscapes and
+                                beautiful natural views.
+                            </p>
+
+                        </div>
+
+
+                        <div class="surroundings-point">
+
+                            <span>✦</span>
+
+                            <p>
+                                Opportunities to explore local
+                                culture and village life.
+                            </p>
+
+                        </div>
+
+
+                        <div class="surroundings-point">
+
+                            <span>✦</span>
+
+                            <p>
+                                Relaxing moments surrounded by
+                                greenery and fresh mountain air.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="surroundings-image">
+
+                    <img
+                        src="image/04_Mountain_Landscape.jpg"
+                        alt="Beautiful mountain landscape surrounding the homestay">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+
+        <section class="story-cta">
+
+            <div class="story-cta-content">
+
+                <h2>Your Mountain Escape Begins Here</h2>
+
+                <p>
+                    Come for the views, stay for the warmth
+                    and leave with memories worth keeping.
+                    We would love to welcome you to The Mountain Nest.
+                </p>
+
+                <a href="rooms.html" class="btn hero-primary-btn">
+                    Explore Our Rooms
+                </a>
+
+                <a href="booking.html" class="btn hero-secondary-btn">
+                    Book Your Stay
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <!-- FOOTER BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo footer-logo">
+
+                    <span class="logo-icon">🏡</span>
+
+                    <span class="logo-text">
+                        <strong>The Mountain Nest</strong>
+                        <small>Homestay</small>
+                    </span>
+
+                </a>
+
+                <p>
+                    Stay • Explore • Experience
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="experiences.html">Experiences</a>
+                <a href="booking.html">Booking</a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+            <div class="footer-contact">
+
+                <h3>Get in Touch</h3>
+
+                <p>Phone: +91 98765 43210</p>
+
+                <p>Email: stay@themountainnest.com</p>
+
+                <p>Location: Mountain Region, India</p>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="YouTube">YouTube</a>
+
+            </div>
+
+        </div>
+
+<div class="demo-disclaimer">
+    <h4>Portfolio Demo Website</h4>
+
+    <p>
+        The Mountain Nest is a fictional homestay website
+        created for portfolio and demonstration purposes.
+        It does not represent a real business or accommodation service.
+    </p>
+
+    <p>
+        All images featured on this website are AI-generated
+        and are used for illustrative purposes only. They do
+        not depict actual properties or real-world locations.
+    </p>
+</div>
+
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 The Mountain Nest Homestay.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

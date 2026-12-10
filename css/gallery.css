@@ -1,0 +1,887 @@
+
+/* =========================================
+   THE MOUNTAIN NEST
+   GALLERY PAGE STYLESHEET
+========================================= */
+
+
+/* =========================================
+   01. GALLERY HERO
+========================================= */
+
+.gallery-hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    color: #F8F1E7;
+
+    background:
+        linear-gradient(
+            rgba(32, 23, 17, 0.55),
+            rgba(32, 23, 17, 0.75)
+        ),
+        url("../image/04_Mountain_Landscape.jpg")
+        center/cover no-repeat;
+}
+
+.gallery-hero-content {
+    width: 100%;
+    max-width: 850px;
+    padding: 90px 20px;
+}
+
+.gallery-eyebrow {
+    display: block;
+    color: #E9D9C3;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.gallery-hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: #F8F1E7;
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.gallery-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #F0E3D0;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   02. BREADCRUMB
+========================================= */
+
+.gallery-breadcrumb {
+    background: #2B211B;
+    padding: 15px 0;
+    color: #E9D9C3;
+    font-size: 13px;
+}
+
+.gallery-breadcrumb a {
+    color: #C5A46D;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.gallery-breadcrumb a:hover {
+    color: #F8F1E7;
+}
+
+.gallery-breadcrumb span {
+    margin-right: 7px;
+}
+
+
+/* =========================================
+   03. GALLERY INTRODUCTION
+========================================= */
+
+.gallery-intro {
+    background: #E8D8C2;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.gallery-intro-content {
+    max-width: 780px;
+    margin: auto;
+}
+
+.gallery-section-label {
+    display: block;
+    color: #8A6749;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.gallery-intro h2 {
+    font-family: 'Playfair Display', serif;
+    color: #382820;
+    font-size: clamp(30px, 4vw, 44px);
+    margin: 15px 0 20px;
+}
+
+.gallery-intro p {
+    color: #604637;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   04. GALLERY MAIN SECTION
+========================================= */
+
+.gallery-section {
+    background: #DDC7A9;
+    padding: 85px 0 95px;
+}
+
+.gallery-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.gallery-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #382820;
+    font-size: clamp(30px, 4vw, 43px);
+    margin: 15px 0;
+}
+
+.gallery-heading p {
+    color: #604637;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   05. CATEGORY FILTER BUTTONS
+========================================= */
+
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.gallery-filter {
+    border: 1px solid #A17C5C;
+    background: transparent;
+    color: #604637;
+
+    padding: 11px 22px;
+    border-radius: 30px;
+
+    font-family: 'Lato', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.gallery-filter:hover {
+    background: #604637;
+    border-color: #604637;
+    color: #F8F1E7;
+    transform: translateY(-2px);
+}
+
+.gallery-filter.active {
+    background: #382820;
+    border-color: #382820;
+    color: #F8F1E7;
+}
+
+.gallery-filter:focus-visible {
+    outline: 2px solid #C5A46D;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   06. GALLERY GRID
+========================================= */
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    grid-auto-rows: 260px;
+
+    gap: 20px;
+}
+
+
+/* =========================================
+   07. GALLERY ITEMS
+========================================= */
+
+.gallery-item {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+
+    background: #604637;
+
+    box-shadow:
+        0 8px 22px rgba(43, 33, 27, 0.12);
+
+    animation: galleryFadeIn 0.4s ease both;
+}
+
+.gallery-item.hidden {
+    display: none;
+}
+
+.gallery-image-button {
+    position: relative;
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 0;
+    border: none;
+
+    background: transparent;
+    cursor: pointer;
+
+    overflow: hidden;
+    text-align: left;
+}
+
+.gallery-image-button img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.6s ease,
+        filter 0.5s ease;
+}
+
+
+/* IMAGE HOVER */
+
+.gallery-item:hover .gallery-image-button img {
+    transform: scale(1.08);
+    filter: brightness(0.82);
+}
+
+
+/* =========================================
+   08. IMAGE OVERLAY
+========================================= */
+
+.gallery-image-overlay {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: 45px 22px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+
+    background:
+        linear-gradient(
+            transparent,
+            rgba(32, 23, 17, 0.88)
+        );
+
+    opacity: 0.95;
+
+    transition: opacity 0.3s ease;
+}
+
+.gallery-image-title {
+    color: #F8F1E7;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.gallery-image-category {
+    color: #E9D9C3;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   09. ZOOM ICON
+========================================= */
+
+.gallery-zoom-icon {
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(248, 241, 231, 0.75);
+    border-radius: 50%;
+
+    color: #F8F1E7;
+    background: rgba(43, 33, 27, 0.45);
+
+    font-size: 25px;
+    font-weight: 300;
+
+    opacity: 0;
+    transform: scale(0.8);
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+.gallery-item:hover .gallery-zoom-icon {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.gallery-image-button:focus-visible {
+    outline: 3px solid #C5A46D;
+    outline-offset: -4px;
+}
+
+
+/* =========================================
+   10. GALLERY ANIMATION
+========================================= */
+
+@keyframes galleryFadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   11. GALLERY QUOTE
+========================================= */
+
+.gallery-quote {
+    background: #2B211B;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.gallery-quote-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.gallery-quote-mark {
+    display: block;
+
+    color: #C5A46D;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    line-height: 1;
+}
+
+.gallery-quote h2 {
+    color: #F8F1E7;
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 36px);
+    line-height: 1.5;
+
+    margin: 15px 0;
+}
+
+.gallery-quote p {
+    color: #C5A46D;
+
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   12. GALLERY CTA
+========================================= */
+
+.gallery-cta {
+    padding: 90px 20px;
+    text-align: center;
+    color: #F8F1E7;
+
+    background:
+        linear-gradient(
+            rgba(32, 23, 17, 0.72),
+            rgba(32, 23, 17, 0.80)
+        ),
+        url("../image/15_Sunset_View.jpg")
+        center/cover no-repeat;
+}
+
+.gallery-cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.gallery-cta h2 {
+    font-family: 'Playfair Display', serif;
+
+    color: #F8F1E7;
+
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.3;
+
+    margin: 15px 0 18px;
+}
+
+.gallery-cta p {
+    color: #E9D9C3;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 28px;
+}
+
+.gallery-cta-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.gallery-cta-buttons .btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   13. LIGHTBOX BACKGROUND
+========================================= */
+
+.gallery-lightbox {
+    position: fixed;
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 75px;
+
+    background: rgba(25, 18, 14, 0.96);
+
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+}
+
+.gallery-lightbox[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   14. LIGHTBOX CONTENT
+========================================= */
+
+.lightbox-content {
+    width: 100%;
+    max-width: 1050px;
+    max-height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox-content img {
+    display: block;
+
+    max-width: 100%;
+    max-height: 72vh;
+
+    object-fit: contain;
+
+    box-shadow:
+        0 12px 45px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================
+   15. LIGHTBOX CAPTION
+========================================= */
+
+.lightbox-caption {
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.lightbox-caption h3 {
+    color: #F8F1E7;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+
+    margin-bottom: 7px;
+}
+
+.lightbox-caption p {
+    color: #C5A46D;
+
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    margin-bottom: 8px;
+}
+
+.lightbox-caption span {
+    color: #E9D9C3;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   16. LIGHTBOX CONTROLS
+========================================= */
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(248, 241, 231, 0.35);
+
+    color: #F8F1E7;
+    background: rgba(96, 70, 55, 0.55);
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.lightbox-close:hover,
+.lightbox-prev:hover,
+.lightbox-next:hover {
+    background: #A17C5C;
+    border-color: #C5A46D;
+}
+
+
+/* CLOSE BUTTON */
+
+.lightbox-close {
+    top: 25px;
+    right: 30px;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    font-size: 32px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+
+/* PREVIOUS BUTTON */
+
+.lightbox-prev {
+    left: 25px;
+
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    font-size: 17px;
+}
+
+
+/* NEXT BUTTON */
+
+.lightbox-next {
+    right: 25px;
+
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    font-size: 17px;
+}
+
+
+/* =========================================
+   17. LIGHTBOX FOCUS
+========================================= */
+
+.lightbox-close:focus-visible,
+.lightbox-prev:focus-visible,
+.lightbox-next:focus-visible {
+    outline: 2px solid #C5A46D;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   18. RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 250px;
+        gap: 18px;
+    }
+
+    .gallery-section {
+        padding: 75px 0 85px;
+    }
+
+    .gallery-lightbox {
+        padding: 35px 65px;
+    }
+
+}
+
+
+/* =========================================
+   19. RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .gallery-hero {
+        min-height: 360px;
+    }
+
+    .gallery-hero-content {
+        padding: 75px 20px;
+    }
+
+    .gallery-hero p {
+        font-size: 14px;
+    }
+
+    .gallery-intro {
+        padding: 65px 0;
+    }
+
+    .gallery-intro p {
+        font-size: 14px;
+    }
+
+    .gallery-section {
+        padding: 65px 0 75px;
+    }
+
+    .gallery-heading {
+        margin-bottom: 30px;
+    }
+
+    .gallery-heading p {
+        font-size: 14px;
+    }
+
+    .gallery-filters {
+        gap: 9px;
+        margin-bottom: 30px;
+    }
+
+    .gallery-filter {
+        padding: 9px 16px;
+        font-size: 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 190px;
+        gap: 12px;
+    }
+
+    .gallery-image-overlay {
+        padding: 35px 12px 12px;
+    }
+
+    .gallery-image-title {
+        font-size: 16px;
+    }
+
+    .gallery-image-category {
+        font-size: 9px;
+    }
+
+    .gallery-zoom-icon {
+        width: 30px;
+        height: 30px;
+
+        top: 10px;
+        right: 10px;
+
+        font-size: 20px;
+
+        opacity: 1;
+        transform: none;
+    }
+
+    .gallery-quote {
+        padding: 65px 20px;
+    }
+
+    .gallery-cta {
+        padding: 70px 20px;
+    }
+
+    .gallery-lightbox {
+        padding: 65px 15px 35px;
+    }
+
+    .lightbox-content img {
+        max-height: 65vh;
+    }
+
+    .lightbox-close {
+        top: 15px;
+        right: 15px;
+
+        width: 38px;
+        height: 38px;
+
+        font-size: 27px;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+        width: 38px;
+        height: 38px;
+
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .lightbox-prev {
+        left: 8px;
+    }
+
+    .lightbox-next {
+        right: 8px;
+    }
+
+    .lightbox-caption h3 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =========================================
+   20. RESPONSIVE - SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .gallery-hero-content {
+        padding: 65px 15px;
+    }
+
+    .gallery-eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .gallery-grid {
+        grid-auto-rows: 155px;
+        gap: 9px;
+    }
+
+    .gallery-image-title {
+        font-size: 14px;
+    }
+
+    .gallery-image-category {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .gallery-filter {
+        padding: 8px 13px;
+        font-size: 11px;
+    }
+
+    .gallery-lightbox {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+}
+
+
+/* =========================================
+   21. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-item,
+    .gallery-image-button img,
+    .gallery-filter,
+    .gallery-lightbox,
+    .gallery-zoom-icon {
+        animation: none;
+        transition: none;
+    }
+
+}

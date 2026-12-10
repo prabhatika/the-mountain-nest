@@ -1,0 +1,842 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="robots" content="noindex">
+    <meta name="description" content="Book your peaceful mountain stay at The Mountain Nest. Choose your room, select your dates and plan your mountain escape.">
+
+    <title>Book Your Stay | The Mountain Nest</title>
+
+<!-- Open Graph Metadata -->
+<meta property="og:title" content="Book Your Stay | The Mountain Nest">
+<meta property="og:description" content="Plan your peaceful mountain getaway. Explore your stay options and make a booking at The Mountain Nest.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Booking CSS -->
+    <link rel="stylesheet" href="css/booking.css">
+</head>
+
+<body id="top">
+
+<!-- =================================
+     HEADER & NAVIGATION
+================================== -->
+
+<header class="site-header">
+
+    <div class="container header-container">
+
+        <!-- Logo -->
+        <a href="index.html" class="logo" aria-label="The Mountain Nest home">
+
+            <span class="logo-icon">⌂</span>
+
+            <span class="logo-text">
+                <strong>The Mountain Nest</strong>
+                <small>HOMESTAY IN THE HILLS</small>
+            </span>
+
+        </a>
+
+
+        <!-- Mobile Menu Button -->
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mainNav">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+
+        <!-- Navigation -->
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+
+            <a href="index.html" class="nav-link">
+                Home
+            </a>
+
+
+            <!-- About Dropdown -->
+            <div class="nav-dropdown">
+
+                <button
+                    class="dropdown-toggle"
+                    id="aboutToggle"
+                    aria-expanded="false"
+                    aria-controls="aboutMenu">
+
+                    About
+                    <span aria-hidden="true">⌄</span>
+
+                </button>
+
+
+                <div class="dropdown-menu" id="aboutMenu">
+
+                    <a href="about.html#our-story">
+                        Our Story
+                    </a>
+
+                    <a href="rooms.html">
+                        Rooms
+                    </a>
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <a href="experiences.html" class="nav-link">
+                Experiences
+            </a>
+
+
+            <a href="booking.html" class="nav-link active">
+                Booking
+            </a>
+
+
+            <a href="contact.html" class="nav-link">
+                Contact
+            </a>
+
+
+            <!-- Header Booking Button -->
+            <a href="booking.html" class="btn header-book-btn">
+                Book Your Stay
+                <span>↗</span>
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+    <main>
+
+        <!-- =====================================
+             BOOKING HERO
+        ====================================== -->
+
+        <section class="booking-hero">
+
+            <div class="booking-hero-overlay"></div>
+
+            <div class="container booking-hero-content">
+
+                <span class="section-eyebrow">YOUR MOUNTAIN ESCAPE</span>
+
+                <h1>Book Your Stay</h1>
+
+                <p>
+                    A peaceful stay, beautiful surroundings and
+                    memories waiting to be made.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BREADCRUMB
+        ====================================== -->
+
+        <div class="booking-breadcrumb">
+
+            <div class="container">
+
+                <a href="index.html">Home</a>
+
+                <span>/</span>
+
+                <span>Booking</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================
+             BOOKING INTRO
+        ====================================== -->
+
+        <section class="booking-intro section-padding">
+
+            <div class="container">
+
+                <span class="section-eyebrow">PLAN YOUR VISIT</span>
+
+                <h2 class="section-title">
+                    Reserve Your Little Escape
+                </h2>
+
+                <p>
+                    Choose your favourite room, select your preferred
+                    dates and share a few details with us. Your mountain
+                    getaway begins here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BOOKING SECTION
+        ====================================== -->
+
+        <section class="booking-section section-padding">
+
+            <div class="container">
+
+                <div class="booking-layout">
+
+                    <!-- BOOKING FORM -->
+
+                    <div class="booking-form-wrapper">
+
+                        <form id="bookingForm" novalidate>
+
+                            <!-- ROOM SELECTION -->
+
+                            <div class="booking-form-section">
+
+                                <div class="booking-step-heading">
+
+                                    <span class="booking-step-number">01</span>
+
+                                    <div>
+                                        <h2>Choose Your Room</h2>
+
+                                        <p>
+                                            Select the room that feels right for you.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="booking-field">
+
+                                    <label for="roomSelect">
+                                        Select Room <span>*</span>
+                                    </label>
+
+                                    <select id="roomSelect"
+                                            name="room"
+                                            required>
+
+                                        <option value="">
+                                            Choose your room
+                                        </option>
+
+                                    </select>
+
+                                    <small class="field-error" id="roomError"></small>
+
+                                </div>
+
+
+                                <div class="selected-room-info"
+                                     id="selectedRoomInfo"
+                                     hidden>
+
+                                    <img id="selectedRoomImage"
+                                         src=""
+                                         alt="Selected room">
+
+                                    <div class="selected-room-details">
+
+                                        <h3 id="selectedRoomName"></h3>
+
+                                        <p id="selectedRoomDescription"></p>
+
+                                        <strong id="selectedRoomPrice"></strong>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- DATE SELECTION -->
+
+                            <div class="booking-form-section">
+
+                                <div class="booking-step-heading">
+
+                                    <span class="booking-step-number">02</span>
+
+                                    <div>
+                                        <h2>Select Your Dates</h2>
+
+                                        <p>
+                                            Choose your check-in and check-out dates.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="date-selection-summary">
+
+                                    <div class="date-summary-box">
+
+                                        <span>CHECK-IN</span>
+
+                                        <strong id="checkInDisplay">
+                                            Select date
+                                        </strong>
+
+                                    </div>
+
+                                    <div class="date-summary-divider"></div>
+
+                                    <div class="date-summary-box">
+
+                                        <span>CHECK-OUT</span>
+
+                                        <strong id="checkOutDisplay">
+                                            Select date
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="booking-calendar">
+
+                                    <div class="calendar-header">
+
+                                        <button type="button"
+                                                class="calendar-nav"
+                                                id="calendarPrev"
+                                                aria-label="Previous month">
+
+                                            &#10094;
+
+                                        </button>
+
+                                        <h3 id="calendarMonthYear"></h3>
+
+                                        <button type="button"
+                                                class="calendar-nav"
+                                                id="calendarNext"
+                                                aria-label="Next month">
+
+                                            &#10095;
+
+                                        </button>
+
+                                    </div>
+
+
+                                    <div class="calendar-weekdays">
+
+                                        <span>Sun</span>
+                                        <span>Mon</span>
+                                        <span>Tue</span>
+                                        <span>Wed</span>
+                                        <span>Thu</span>
+                                        <span>Fri</span>
+                                        <span>Sat</span>
+
+                                    </div>
+
+
+                                    <div class="calendar-days"
+                                         id="calendarDays">
+
+                                    </div>
+
+
+                                    <div class="calendar-legend">
+
+                                        <div>
+                                            <span class="legend-dot available-dot"></span>
+                                            Available
+                                        </div>
+
+                                        <div>
+                                            <span class="legend-dot selected-dot"></span>
+                                            Selected
+                                        </div>
+
+                                        <div>
+                                            <span class="legend-dot booked-dot"></span>
+                                            Booked
+                                        </div>
+
+                                    </div>
+
+
+                                    <p class="calendar-help-text"
+                                       id="calendarHelpText">
+
+                                        First select your check-in date,
+                                        then select your check-out date.
+
+                                    </p>
+
+                                </div>
+
+
+                                <small class="field-error" id="dateError"></small>
+
+                            </div>
+
+
+                            <!-- GUEST DETAILS -->
+
+                            <div class="booking-form-section">
+
+                                <div class="booking-step-heading">
+
+                                    <span class="booking-step-number">03</span>
+
+                                    <div>
+                                        <h2>Guest Details</h2>
+
+                                        <p>
+                                            Tell us a little about yourself.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="booking-fields-grid">
+
+                                    <div class="booking-field">
+
+                                        <label for="guestName">
+                                            Full Name <span>*</span>
+                                        </label>
+
+                                        <input type="text"
+                                               id="guestName"
+                                               name="guestName"
+                                               placeholder="Enter your full name"
+                                               autocomplete="name"
+                                               required>
+
+                                        <small class="field-error"
+                                               id="nameError"></small>
+
+                                    </div>
+
+
+                                    <div class="booking-field">
+
+                                        <label for="guestEmail">
+                                            Email Address <span>*</span>
+                                        </label>
+
+                                        <input type="email"
+                                               id="guestEmail"
+                                               name="guestEmail"
+                                               placeholder="Enter your email"
+                                               autocomplete="email"
+                                               required>
+
+                                        <small class="field-error"
+                                               id="emailError"></small>
+
+                                    </div>
+
+
+                                    <div class="booking-field">
+
+                                        <label for="guestPhone">
+                                            Phone Number <span>*</span>
+                                        </label>
+
+                                        <input type="tel"
+                                               id="guestPhone"
+                                               name="guestPhone"
+                                               placeholder="Enter your phone number"
+                                               autocomplete="tel"
+                                               required>
+
+                                        <small class="field-error"
+                                               id="phoneError"></small>
+
+                                    </div>
+
+
+                                    <div class="booking-field">
+
+                                        <label for="guestCount">
+                                            Number of Guests <span>*</span>
+                                        </label>
+
+                                        <select id="guestCount"
+                                                name="guestCount"
+                                                required>
+
+                                            <option value="1">1 Guest</option>
+                                            <option value="2" selected>2 Guests</option>
+                                            <option value="3">3 Guests</option>
+                                            <option value="4">4 Guests</option>
+                                            <option value="5">5 Guests</option>
+                                            <option value="6">6 Guests</option>
+
+                                        </select>
+
+                                        <small class="field-error"
+                                               id="guestError"></small>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="booking-field">
+
+                                    <label for="specialRequest">
+                                        Special Requests
+                                        <span class="optional-label">(Optional)</span>
+                                    </label>
+
+                                    <textarea id="specialRequest"
+                                              name="specialRequest"
+                                              rows="4"
+                                              placeholder="Any special requests or preferences?"></textarea>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SUBMIT -->
+
+                            <div class="booking-submit-area">
+
+                                <p>
+                                    Please review your booking details
+                                    before submitting.
+                                </p>
+
+<div class="form-demo-notice">
+    <strong>Demo Booking Form</strong>
+    <p>
+        This is a portfolio demonstration only.
+        No real reservations will be made or processed.
+    </p>
+</div>
+
+                                <button type="submit"
+                                        class="btn btn-primary booking-submit-btn"
+                                        id="bookingSubmit">
+
+                                    Submit Booking
+
+                                </button>
+
+                                <small class="booking-demo-note">
+                                    Demo booking form — no payment or
+                                    actual reservation will be processed.
+                                </small>
+
+                            </div>
+
+
+                            <!-- CONFIRMATION MESSAGE -->
+
+                            <div class="booking-confirmation"
+                                 id="bookingConfirmation"
+                                 role="status"
+                                 aria-live="polite"
+                                 hidden>
+
+                                <div class="confirmation-icon">✓</div>
+
+                                <h3>Thank You!</h3>
+
+                                <p>
+                                    Your demo booking request has been
+                                    completed successfully.
+                                </p>
+
+                                <p class="confirmation-reference"
+                                   id="confirmationDetails"></p>
+
+                                <button type="button"
+                                        class="btn btn-secondary"
+                                        id="newBookingButton">
+
+                                    Make Another Booking
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+                    <!-- BOOKING SUMMARY -->
+
+                    <aside class="booking-summary">
+
+                        <div class="booking-summary-inner">
+
+                            <span class="section-eyebrow">
+                                YOUR STAY
+                            </span>
+
+                            <h2>Booking Summary</h2>
+
+                            <div class="summary-room-preview"
+                                 id="summaryRoomPreview">
+
+                                <img src="image/02_Homestay_Exterior.jpg"
+                                     alt="The Mountain Nest homestay">
+
+                                <div>
+                                    <h3>The Mountain Nest</h3>
+
+                                    <p>Your home in the hills</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="summary-row">
+
+                                <span>Room</span>
+
+                                <strong id="summaryRoom">
+                                    Not selected
+                                </strong>
+
+                            </div>
+
+
+                            <div class="summary-row">
+
+                                <span>Check-in</span>
+
+                                <strong id="summaryCheckIn">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div class="summary-row">
+
+                                <span>Check-out</span>
+
+                                <strong id="summaryCheckOut">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div class="summary-row">
+
+                                <span>Number of Nights</span>
+
+                                <strong id="summaryNights">
+                                    0
+                                </strong>
+
+                            </div>
+
+
+                            <div class="summary-row">
+
+                                <span>Guests</span>
+
+                                <strong id="summaryGuests">
+                                    2
+                                </strong>
+
+                            </div>
+
+
+                            <div class="summary-divider"></div>
+
+
+                            <div class="summary-price-row">
+
+                                <span>Price per Night</span>
+
+                                <strong id="summaryPricePerNight">
+                                    ₹0
+                                </strong>
+
+                            </div>
+
+
+                            <div class="summary-total-row">
+
+                                <span>Estimated Total</span>
+
+                                <strong id="summaryTotal">
+                                    ₹0
+                                </strong>
+
+                            </div>
+
+
+                            <p class="summary-disclaimer">
+                                This is an estimated room cost for
+                                demonstration purposes. Final pricing
+                                and availability would be confirmed
+                                through the booking system.
+                            </p>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BOOKING CTA
+        ====================================== -->
+
+        <section class="booking-bottom-cta">
+
+            <div class="container">
+
+                <span class="section-eyebrow">
+                    A LITTLE ESCAPE AWAITS
+                </span>
+
+                <h2>
+                    Your Mountain Story Starts Here
+                </h2>
+
+                <p>
+                    Take a break, breathe deeply and enjoy the
+                    simple beauty of mountain life.
+                </p>
+
+                <a href="contact.html" class="btn btn-primary">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <span class="logo-main">THE MOUNTAIN NEST</span>
+                    <span class="logo-tagline">A HOME IN THE HILLS</span>
+                </a>
+
+                <p>
+                    A peaceful mountain retreat where nature,
+                    comfort and warm hospitality come together.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="experiences.html">Experiences</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <p>Phone: +91 98765 43210</p>
+
+                <p>Email: hello@themountainnest.com</p>
+
+                <p>Location: Mountain Region, India</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container">
+
+                <p>
+                    &copy; <span id="copyrightYear">2026</span>
+                    The Mountain Nest. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- EXISTING ROOM DATA -->
+    <script src="js/data.js"></script>
+
+    <!-- EXISTING SITE JAVASCRIPT -->
+    <script src="js/main.js"></script>
+
+    <!-- BOOKING JAVASCRIPT -->
+    <script src="js/booking.js"></script>
+
+</body>
+</html>

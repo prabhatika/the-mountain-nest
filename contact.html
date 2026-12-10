@@ -1,0 +1,1950 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="description"
+          content="Get in touch with The Mountain Nest. Contact us for room enquiries, bookings and information about your mountain getaway.">
+
+    <title>Contact Us | The Mountain Nest</title>
+
+<!-- Open Graph Metadata -->
+<meta property="og:title" content="Contact Us | The Mountain Nest">
+<meta property="og:description" content="Get in touch with The Mountain Nest for enquiries, booking assistance and information about your peaceful mountain getaway.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+
+    <!-- =====================================
+         CONTACT PAGE CSS
+    ====================================== -->
+
+    <style>
+
+        /* GENERAL */
+
+        .contact-hero {
+            position: relative;
+            min-height: 390px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background:
+                url("image/04_Mountain_Landscape.jpg")
+                center / cover no-repeat;
+            overflow: hidden;
+        }
+
+        .contact-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(43, 33, 27, 0.65);
+        }
+
+        .contact-hero-content {
+            position: relative;
+            z-index: 1;
+            padding: 60px 20px;
+            color: #F8F1E7;
+        }
+
+        .contact-hero .section-eyebrow {
+            color: #D8BD8D;
+            letter-spacing: 3px;
+        }
+
+        .contact-hero h1 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(42px, 6vw, 66px);
+            font-weight: 500;
+            margin: 15px 0;
+        }
+
+        .contact-hero p {
+            max-width: 600px;
+            margin: auto;
+            color: #E9D9C3;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+
+        /* BREADCRUMB */
+
+        .contact-breadcrumb {
+            background: #E8D8C2;
+            padding: 15px 0;
+            font-size: 13px;
+            color: #604637;
+        }
+
+        .contact-breadcrumb .container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .contact-breadcrumb a {
+            color: #604637;
+            text-decoration: none;
+        }
+
+        .contact-breadcrumb a:hover {
+            color: #A17C5C;
+        }
+
+
+        /* INTRO */
+
+        .contact-intro {
+            background: #F3E9D9;
+            text-align: center;
+        }
+
+        .contact-intro .container {
+            max-width: 760px;
+        }
+
+        .contact-intro .section-eyebrow {
+            color: #A17C5C;
+            letter-spacing: 2px;
+        }
+
+        .contact-intro h2 {
+            color: #382820;
+            margin: 12px 0 16px;
+        }
+
+        .contact-intro p {
+            color: #705B4B;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+
+        /* CONTACT INFORMATION */
+
+        .contact-info-section {
+            background: #E8D8C2;
+        }
+
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .contact-info-card {
+            background: #F0E3D0;
+            padding: 32px 22px;
+            text-align: center;
+            border: 1px solid #D9C6AE;
+            border-radius: 4px;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .contact-info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(56, 40, 32, 0.09);
+        }
+
+        .contact-info-icon {
+            width: 55px;
+            height: 55px;
+            margin: 0 auto 17px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #604637;
+            color: #F8F1E7;
+            font-size: 22px;
+        }
+
+        .contact-info-card h3 {
+            font-family: "Playfair Display", serif;
+            color: #382820;
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .contact-info-card p {
+            color: #806A55;
+            font-size: 13px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .contact-info-card a {
+            color: #604637;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-info-card a:hover {
+            color: #A17C5C;
+        }
+
+
+        /* CONTACT FORM SECTION */
+
+        .contact-form-section {
+            background: #F3E9D9;
+        }
+
+        .contact-form-layout {
+            display: grid;
+            grid-template-columns: 0.85fr 1.4fr;
+            gap: 45px;
+            align-items: start;
+        }
+
+        .contact-form-content {
+            padding-top: 15px;
+        }
+
+        .contact-form-content .section-eyebrow {
+            color: #A17C5C;
+            letter-spacing: 2px;
+        }
+
+        .contact-form-content h2 {
+            color: #382820;
+            font-family: "Playfair Display", serif;
+            font-size: 35px;
+            font-weight: 500;
+            line-height: 1.3;
+            margin: 15px 0;
+        }
+
+        .contact-form-content > p {
+            color: #806A55;
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 25px;
+        }
+
+        .contact-form-note {
+            padding: 18px;
+            background: #E8D8C2;
+            border-left: 3px solid #A17C5C;
+            color: #705B4B;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+
+        /* FORM */
+
+        .contact-form-wrapper {
+            padding: 35px;
+            background: #E8D8C2;
+            border: 1px solid #D8C4AA;
+            border-radius: 4px;
+        }
+
+        .contact-form-wrapper h3 {
+            font-family: "Playfair Display", serif;
+            color: #382820;
+            font-size: 25px;
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+
+        .contact-form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .contact-field {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 18px;
+            min-width: 0;
+        }
+
+        .contact-field.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .contact-field label {
+            color: #493529;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .contact-field label span {
+            color: #A34C3C;
+        }
+
+        .contact-field input,
+        .contact-field select,
+        .contact-field textarea {
+            width: 100%;
+            min-width: 0;
+            padding: 14px;
+            background: #F8F1E7;
+            border: 1px solid #D4C0A7;
+            border-radius: 3px;
+            outline: none;
+            color: #382820;
+            font-family: "Lato", sans-serif;
+            font-size: 14px;
+            transition: border-color 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .contact-field input:focus,
+        .contact-field select:focus,
+        .contact-field textarea:focus {
+            border-color: #A17C5C;
+            box-shadow: 0 0 0 3px rgba(161, 124, 92, 0.12);
+        }
+
+        .contact-field input::placeholder,
+        .contact-field textarea::placeholder {
+            color: #A38F7C;
+        }
+
+        .contact-field textarea {
+            min-height: 135px;
+            resize: vertical;
+            line-height: 1.7;
+        }
+
+        .contact-field-error {
+            color: #A33D32;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .contact-field-error:empty {
+            display: none;
+        }
+
+        .contact-submit-btn {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            font-family: "Lato", sans-serif;
+        }
+
+        .contact-demo-note {
+            display: block;
+            margin-top: 12px;
+            color: #8A745E;
+            font-size: 11px;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+
+        /* FORM SUCCESS */
+
+        .contact-success {
+            padding: 25px;
+            margin-top: 20px;
+            text-align: center;
+            background: #E5EBD9;
+            border: 1px solid #C3D0B5;
+            border-radius: 4px;
+        }
+
+        .contact-success[hidden] {
+            display: none;
+        }
+
+        .contact-success-icon {
+            width: 45px;
+            height: 45px;
+            margin: 0 auto 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #54724D;
+            color: #FFFFFF;
+            border-radius: 50%;
+            font-size: 23px;
+        }
+
+        .contact-success h4 {
+            font-family: "Playfair Display", serif;
+            font-size: 22px;
+            color: #3F593A;
+            margin-bottom: 8px;
+        }
+
+        .contact-success p {
+            color: #52674B;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+
+        /* LOCATION */
+
+        .contact-location-section {
+            background: #DDC7A9;
+        }
+
+        .contact-location-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .contact-location-heading .section-eyebrow {
+            color: #8B684C;
+            letter-spacing: 2px;
+        }
+
+        .contact-location-heading h2 {
+            color: #382820;
+            font-family: "Playfair Display", serif;
+            font-size: 36px;
+            font-weight: 500;
+            margin: 12px 0;
+        }
+
+        .contact-location-heading p {
+            color: #705B4B;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .contact-map-wrapper {
+            width: 100%;
+            height: 390px;
+            overflow: hidden;
+            border: 7px solid #F3E9D9;
+            border-radius: 4px;
+            box-shadow: 0 8px 25px rgba(56, 40, 32, 0.12);
+        }
+
+        .contact-map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .contact-map-caption {
+            text-align: center;
+            color: #806A55;
+            font-size: 11px;
+            line-height: 1.6;
+            margin-top: 13px;
+        }
+
+
+        /* FAQ */
+
+        .contact-faq-section {
+            background: #F3E9D9;
+        }
+
+        .contact-faq-heading {
+            text-align: center;
+            margin-bottom: 38px;
+        }
+
+        .contact-faq-heading .section-eyebrow {
+            color: #A17C5C;
+            letter-spacing: 2px;
+        }
+
+        .contact-faq-heading h2 {
+            font-family: "Playfair Display", serif;
+            color: #382820;
+            font-size: 36px;
+            font-weight: 500;
+            margin: 12px 0;
+        }
+
+        .contact-faq-heading p {
+            color: #806A55;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .contact-faq-list {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .contact-faq-item {
+            margin-bottom: 13px;
+            background: #E8D8C2;
+            border: 1px solid #D8C4AA;
+            border-radius: 3px;
+        }
+
+        .contact-faq-question {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 19px 21px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            text-align: left;
+            color: #493529;
+            font-family: "Playfair Display", serif;
+            font-size: 16px;
+        }
+
+        .contact-faq-question span:last-child {
+            color: #A17C5C;
+            font-family: "Lato", sans-serif;
+            font-size: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-faq-question[aria-expanded="true"] span:last-child {
+            transform: rotate(45deg);
+        }
+
+        .contact-faq-answer {
+            padding: 0 21px 19px;
+            color: #806A55;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .contact-faq-answer[hidden] {
+            display: none;
+        }
+
+
+        /* BOTTOM CTA */
+
+        .contact-bottom-cta {
+            padding: 85px 0;
+            text-align: center;
+            color: #F8F1E7;
+            background:
+                linear-gradient(
+                    rgba(43, 33, 27, 0.78),
+                    rgba(43, 33, 27, 0.78)
+                ),
+                url("image/15_Sunset_View.jpg")
+                center / cover no-repeat;
+        }
+
+        .contact-bottom-cta .section-eyebrow {
+            color: #D8BD8D;
+            letter-spacing: 2px;
+        }
+
+        .contact-bottom-cta h2 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 500;
+            color: #F8F1E7;
+            margin: 14px 0;
+        }
+
+        .contact-bottom-cta p {
+            max-width: 580px;
+            margin: 0 auto 25px;
+            color: #E8D8C2;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+
+        /* ACCESSIBILITY */
+
+        .contact-page button:focus-visible,
+        .contact-page a:focus-visible {
+            outline: 2px solid #A17C5C;
+            outline-offset: 3px;
+        }
+
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .contact-form-layout {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .contact-form-content {
+                max-width: 700px;
+            }
+
+        }
+
+
+        @media (max-width: 700px) {
+
+            .contact-hero {
+                min-height: 320px;
+            }
+
+            .contact-info-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .contact-info-card {
+                padding: 26px 20px;
+            }
+
+            .contact-map-wrapper {
+                height: 320px;
+            }
+
+        }
+
+
+        @media (max-width: 520px) {
+
+            .contact-hero {
+                min-height: 280px;
+            }
+
+            .contact-hero h1 {
+                font-size: 40px;
+            }
+
+            .contact-hero p {
+                font-size: 13px;
+            }
+
+            .contact-form-wrapper {
+                padding: 23px 16px;
+            }
+
+            .contact-form-grid {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-field.full-width {
+                grid-column: auto;
+            }
+
+            .contact-form-content h2 {
+                font-size: 29px;
+            }
+
+            .contact-location-heading h2,
+            .contact-faq-heading h2 {
+                font-size: 29px;
+            }
+
+            .contact-map-wrapper {
+                height: 270px;
+                border-width: 4px;
+            }
+
+            .contact-faq-question {
+                padding: 16px;
+                font-size: 14px;
+            }
+
+            .contact-faq-answer {
+                padding: 0 16px 16px;
+            }
+
+            .contact-bottom-cta {
+                padding: 65px 0;
+            }
+
+        }
+
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .contact-page *,
+            .contact-page *::before,
+            .contact-page *::after {
+                scroll-behavior: auto !important;
+                transition: none !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body id="top" class="contact-page">
+
+<!-- =================================
+     HEADER & NAVIGATION
+================================== -->
+
+<header class="site-header">
+
+    <div class="container header-container">
+
+        <!-- Logo -->
+        <a href="index.html" class="logo" aria-label="The Mountain Nest home">
+
+            <span class="logo-icon">⌂</span>
+
+            <span class="logo-text">
+                <strong>The Mountain Nest</strong>
+                <small>HOMESTAY IN THE HILLS</small>
+            </span>
+
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mainNav">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- Navigation -->
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+
+            <a href="index.html" class="nav-link">
+                Home
+            </a>
+
+            <!-- About Dropdown -->
+            <div class="nav-dropdown">
+
+                <button
+                    class="dropdown-toggle"
+                    id="aboutToggle"
+                    aria-expanded="false"
+                    aria-controls="aboutMenu">
+
+                    About
+                    <span aria-hidden="true">⌄</span>
+
+                </button>
+
+                <div class="dropdown-menu" id="aboutMenu">
+
+                    <a href="about.html#our-story">
+                        Our Story
+                    </a>
+
+                    <a href="rooms.html">
+                        Rooms
+                    </a>
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+                </div>
+
+            </div>
+
+            <a href="experiences.html" class="nav-link">
+                Experiences
+            </a>
+
+            <a href="booking.html" class="nav-link">
+                Booking
+            </a>
+
+            <a href="contact.html" class="nav-link active">
+                Contact
+            </a>
+
+            <!-- Header Booking Button -->
+            <a href="booking.html" class="btn header-book-btn">
+                Book Your Stay
+                <span>↗</span>
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+    <main>
+
+
+        <!-- =====================================
+             HERO
+        ====================================== -->
+
+        <section class="contact-hero">
+
+            <div class="contact-hero-overlay"></div>
+
+            <div class="contact-hero-content">
+
+                <span class="section-eyebrow">
+                    WE WOULD LOVE TO HEAR FROM YOU
+                </span>
+
+                <h1>Contact Us</h1>
+
+                <p>
+                    Have a question, planning a visit or simply want
+                    to know more about us? We are always happy to connect.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BREADCRUMB
+        ====================================== -->
+
+        <div class="contact-breadcrumb">
+
+            <div class="container">
+
+                <a href="index.html">Home</a>
+
+                <span>/</span>
+
+                <span>Contact</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================
+             INTRO
+        ====================================== -->
+
+        <section class="contact-intro section-padding">
+
+            <div class="container">
+
+                <span class="section-eyebrow">
+                    LET'S CONNECT
+                </span>
+
+                <h2 class="section-title">
+                    We Are Here For You
+                </h2>
+
+                <p>
+                    Whether you need help choosing a room, want to
+                    know about our experiences or have a special
+                    request, feel free to reach out. We would be
+                    delighted to help you plan your stay.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTACT INFORMATION
+        ====================================== -->
+
+        <section class="contact-info-section section-padding">
+
+            <div class="container">
+
+                <div class="contact-info-grid">
+
+
+                    <!-- PHONE -->
+
+                    <div class="contact-info-card">
+
+                        <div class="contact-info-icon">
+                            &#9742;
+                        </div>
+
+                        <h3>Call Us</h3>
+
+                        <p>
+                            Have a quick question?
+                            We would love to talk.
+                        </p>
+
+                        <a href="tel:+919876543210">
+                            +91 98765 43210
+                        </a>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="contact-info-card">
+
+                        <div class="contact-info-icon">
+                            &#9993;
+                        </div>
+
+                        <h3>Email Us</h3>
+
+                        <p>
+                            Send us your questions
+                            and enquiries.
+                        </p>
+
+                        <a href="mailto:hello@themountainnest.com">
+                            hello@themountainnest.com
+                        </a>
+
+                    </div>
+
+
+                    <!-- ADDRESS -->
+
+                    <div class="contact-info-card">
+
+                        <div class="contact-info-icon">
+                            &#9906;
+                        </div>
+
+                        <h3>Our Location</h3>
+
+                        <p>
+                            Find us surrounded by
+                            beautiful mountain scenery.
+                        </p>
+
+                        <a href="#location">
+                            Mountain Region, India
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTACT FORM
+        ====================================== -->
+
+        <section class="contact-form-section section-padding">
+
+            <div class="container">
+
+                <div class="contact-form-layout">
+
+
+                    <!-- LEFT CONTENT -->
+
+                    <div class="contact-form-content">
+
+                        <span class="section-eyebrow">
+                            SEND US A MESSAGE
+                        </span>
+
+                        <h2>
+                            Let's Start A Conversation
+                        </h2>
+
+                        <p>
+                            Tell us what you are looking for.
+                            Whether it is a booking enquiry,
+                            information about our rooms or a
+                            general question, leave us a message.
+                        </p>
+
+                        <div class="contact-form-note">
+
+                            We believe every memorable journey
+                            begins with a simple conversation.
+                            We look forward to hearing from you.
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FORM -->
+
+                    <div class="contact-form-wrapper">
+
+                        <h3>Send Your Message</h3>
+
+
+                        <form id="contactForm" novalidate>
+
+
+                            <div class="contact-form-grid">
+
+
+                                <!-- NAME -->
+
+                                <div class="contact-field">
+
+                                    <label for="contactName">
+                                        Full Name <span>*</span>
+                                    </label>
+
+                                    <input type="text"
+                                           id="contactName"
+                                           name="name"
+                                           placeholder="Your name"
+                                           autocomplete="name"
+                                           required>
+
+                                    <small class="contact-field-error"
+                                           id="contactNameError"></small>
+
+                                </div>
+
+
+                                <!-- EMAIL -->
+
+                                <div class="contact-field">
+
+                                    <label for="contactEmail">
+                                        Email Address <span>*</span>
+                                    </label>
+
+                                    <input type="email"
+                                           id="contactEmail"
+                                           name="email"
+                                           placeholder="Your email address"
+                                           autocomplete="email"
+                                           required>
+
+                                    <small class="contact-field-error"
+                                           id="contactEmailError"></small>
+
+                                </div>
+
+
+                                <!-- PHONE -->
+
+                                <div class="contact-field">
+
+                                    <label for="contactPhone">
+                                        Phone Number
+                                    </label>
+
+                                    <input type="tel"
+                                           id="contactPhone"
+                                           name="phone"
+                                           placeholder="Your phone number"
+                                           autocomplete="tel">
+
+                                    <small class="contact-field-error"
+                                           id="contactPhoneError"></small>
+
+                                </div>
+
+
+                                <!-- SUBJECT -->
+
+                                <div class="contact-field">
+
+                                    <label for="contactSubject">
+                                        Subject <span>*</span>
+                                    </label>
+
+                                    <select id="contactSubject"
+                                            name="subject"
+                                            required>
+
+                                        <option value="">
+                                            Choose a subject
+                                        </option>
+
+                                        <option value="Room Enquiry">
+                                            Room Enquiry
+                                        </option>
+
+                                        <option value="Booking Enquiry">
+                                            Booking Enquiry
+                                        </option>
+
+                                        <option value="Experiences">
+                                            Experiences
+                                        </option>
+
+                                        <option value="General Question">
+                                            General Question
+                                        </option>
+
+                                        <option value="Other">
+                                            Other
+                                        </option>
+
+                                    </select>
+
+                                    <small class="contact-field-error"
+                                           id="contactSubjectError"></small>
+
+                                </div>
+
+
+                                <!-- MESSAGE -->
+
+                                <div class="contact-field full-width">
+
+                                    <label for="contactMessage">
+                                        Your Message <span>*</span>
+                                    </label>
+
+                                    <textarea id="contactMessage"
+                                              name="message"
+                                              placeholder="Write your message here..."
+                                              required></textarea>
+
+                                    <small class="contact-field-error"
+                                           id="contactMessageError"></small>
+
+                                </div>
+
+                            </div>
+
+
+                            <button type="submit"
+                                    class="btn btn-primary contact-submit-btn">
+
+                                Send Message
+
+                            </button>
+
+
+                            <small class="contact-demo-note">
+                                This is a demonstration contact form.
+                                Messages are not sent or stored.
+                            </small>
+
+
+                        </form>
+
+
+                        <!-- SUCCESS MESSAGE -->
+
+                        <div class="contact-success"
+                             id="contactSuccess"
+                             role="status"
+                             aria-live="polite"
+                             hidden>
+
+                            <div class="contact-success-icon">
+                                &#10003;
+                            </div>
+
+                            <h4>Thank You!</h4>
+
+                            <p>
+                                Your demo message has been submitted
+                                successfully. This is a frontend
+                                demonstration only.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             LOCATION
+        ====================================== -->
+
+        <section class="contact-location-section section-padding"
+                 id="location">
+
+            <div class="container">
+
+                <div class="contact-location-heading">
+
+                    <span class="section-eyebrow">
+                        FIND YOUR WAY TO US
+                    </span>
+
+                    <h2>Our Location</h2>
+
+                    <p>
+                        Discover the peaceful surroundings
+                        of The Mountain Nest.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-map-wrapper">
+
+                    <iframe
+                        src="https://maps.google.com/maps?q=mountain%20homestay%20India&t=&z=6&ie=UTF8&iwloc=&output=embed"
+                        title="Map preview of mountain homestay in India"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+
+                <p class="contact-map-caption">
+                    Map shown is a general demonstration preview.
+                    Replace it with the actual homestay location
+                    when the final address is decided.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FAQ
+        ====================================== -->
+
+        <section class="contact-faq-section section-padding">
+
+            <div class="container">
+
+                <div class="contact-faq-heading">
+
+                    <span class="section-eyebrow">
+                        NEED SOME HELP?
+                    </span>
+
+                    <h2>Frequently Asked Questions</h2>
+
+                    <p>
+                        Here are a few answers to common questions
+                        you may have before planning your stay.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-faq-list">
+
+
+                    <!-- FAQ 1 -->
+
+                    <div class="contact-faq-item">
+
+                        <button class="contact-faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                How can I book a room?
+                            </span>
+
+                            <span>+</span>
+
+                        </button>
+
+                        <div class="contact-faq-answer" hidden>
+
+                            You can visit our Booking page, select
+                            your preferred room and dates, and fill
+                            in the booking enquiry form.
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 2 -->
+
+                    <div class="contact-faq-item">
+
+                        <button class="contact-faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                Can I enquire about room availability?
+                            </span>
+
+                            <span>+</span>
+
+                        </button>
+
+                        <div class="contact-faq-answer" hidden>
+
+                            Yes. You can contact us through the
+                            enquiry form or by phone to ask about
+                            your preferred dates.
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 3 -->
+
+                    <div class="contact-faq-item">
+
+                        <button class="contact-faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                Can I ask about local experiences?
+                            </span>
+
+                            <span>+</span>
+
+                        </button>
+
+                        <div class="contact-faq-answer" hidden>
+
+                            Absolutely. You can explore our
+                            Experiences page and contact us
+                            for more information.
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 4 -->
+
+                    <div class="contact-faq-item">
+
+                        <button class="contact-faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                How can I reach the property?
+                            </span>
+
+                            <span>+</span>
+
+                        </button>
+
+                        <div class="contact-faq-answer" hidden>
+
+                            Please contact us for directions
+                            and travel information. The map
+                            section above is currently a
+                            demonstration preview.
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 5 -->
+
+                    <div class="contact-faq-item">
+
+                        <button class="contact-faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                Can I make a special request?
+                            </span>
+
+                            <span>+</span>
+
+                        </button>
+
+                        <div class="contact-faq-answer" hidden>
+
+                            Yes. You can mention your preferences
+                            in the contact form or discuss them
+                            with us directly.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BOTTOM CTA
+        ====================================== -->
+
+        <section class="contact-bottom-cta">
+
+            <div class="container">
+
+                <span class="section-eyebrow">
+                    YOUR MOUNTAIN ESCAPE AWAITS
+                </span>
+
+                <h2>
+                    Ready To Make Memories?
+                </h2>
+
+                <p>
+                    Leave the everyday behind and experience
+                    the warmth, comfort and beauty of mountain life.
+                </p>
+
+                <a href="booking.html" class="btn btn-primary">
+                    Book Your Stay
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+
+                    <span class="logo-main">
+                        THE MOUNTAIN NEST
+                    </span>
+
+                    <span class="logo-tagline">
+                        A HOME IN THE HILLS
+                    </span>
+
+                </a>
+
+                <p>
+                    A peaceful mountain retreat where nature,
+                    comfort and warm hospitality come together.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="experiences.html">Experiences</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <p>Phone: +91 98765 43210</p>
+
+                <p>Email: hello@themountainnest.com</p>
+
+                <p>Location: Mountain Region, India</p>
+
+            </div>
+
+
+        </div>
+
+
+<div class="demo-disclaimer">
+    <h4>Portfolio Demo Website</h4>
+
+    <p>
+        The Mountain Nest is a fictional homestay website
+        created for portfolio and demonstration purposes.
+        It does not represent a real business or accommodation service.
+    </p>
+
+    <p>
+        All images featured on this website are AI-generated
+        and are used for illustrative purposes only. They do
+        not depict actual properties or real-world locations.
+    </p>
+
+    <p>
+        Bookings and contact forms are for demonstration
+        purposes only. No real reservations or inquiries
+        are processed.
+    </p>
+</div>
+
+        <div class="footer-bottom">
+
+            <div class="container">
+
+                <p>
+                    &copy; <span id="copyrightYear">2026</span>
+                    The Mountain Nest. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================
+         CONTACT PAGE JAVASCRIPT
+    ====================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+
+            /* =================================
+               01. MOBILE NAVIGATION
+            ================================== */
+
+            const menuToggle = document.getElementById("menuToggle");
+
+            const mainNav = document.getElementById("mainNav");
+
+            const aboutToggle = document.getElementById("aboutToggle");
+
+
+            if (menuToggle && mainNav) {
+
+                menuToggle.addEventListener("click", function () {
+
+                    const isOpen = mainNav.classList.toggle("active");
+
+                    menuToggle.classList.toggle("active", isOpen);
+
+                    menuToggle.setAttribute(
+                        "aria-expanded",
+                        String(isOpen)
+                    );
+
+                });
+
+
+                mainNav.querySelectorAll("a").forEach(function (link) {
+
+                    link.addEventListener("click", function () {
+
+                        mainNav.classList.remove("active");
+
+                        menuToggle.classList.remove("active");
+
+                        menuToggle.setAttribute("aria-expanded", "false");
+
+                    });
+
+                });
+
+
+                document.addEventListener("click", function (event) {
+
+                    if (
+                        !mainNav.contains(event.target) &&
+                        !menuToggle.contains(event.target)
+                    ) {
+
+                        mainNav.classList.remove("active");
+
+                        menuToggle.classList.remove("active");
+
+                        menuToggle.setAttribute("aria-expanded", "false");
+
+                    }
+
+                });
+
+            }
+
+
+            /* =================================
+               02. ABOUT DROPDOWN
+            ================================== */
+
+            if (aboutToggle) {
+
+                aboutToggle.addEventListener("click", function (event) {
+
+                    event.stopPropagation();
+
+                    const dropdown = aboutToggle.closest(".nav-dropdown");
+
+                    const isOpen =
+                        dropdown.classList.toggle("open");
+
+                    aboutToggle.setAttribute(
+                        "aria-expanded",
+                        String(isOpen)
+                    );
+
+                });
+
+
+                document.addEventListener("click", function (event) {
+
+                    const dropdown =
+                        aboutToggle.closest(".nav-dropdown");
+
+                    if (
+                        dropdown &&
+                        !dropdown.contains(event.target)
+                    ) {
+
+                        dropdown.classList.remove("open");
+
+                        aboutToggle.setAttribute(
+                            "aria-expanded",
+                            "false"
+                        );
+
+                    }
+
+                });
+
+            }
+
+
+            /* =================================
+               03. CONTACT FORM
+            ================================== */
+
+            const contactForm =
+                document.getElementById("contactForm");
+
+            const contactSuccess =
+                document.getElementById("contactSuccess");
+
+
+            const contactName =
+                document.getElementById("contactName");
+
+            const contactEmail =
+                document.getElementById("contactEmail");
+
+            const contactPhone =
+                document.getElementById("contactPhone");
+
+            const contactSubject =
+                document.getElementById("contactSubject");
+
+            const contactMessage =
+                document.getElementById("contactMessage");
+
+
+            function showContactError(id, message) {
+
+                const error = document.getElementById(id);
+
+                if (error) {
+                    error.textContent = message;
+                }
+
+            }
+
+
+            function clearContactErrors() {
+
+                document.querySelectorAll(
+                    ".contact-field-error"
+                ).forEach(function (error) {
+
+                    error.textContent = "";
+
+                });
+
+            }
+
+
+            function validateContactForm() {
+
+                clearContactErrors();
+
+                let isValid = true;
+
+
+                // Name
+
+                if (contactName.value.trim().length < 2) {
+
+                    showContactError(
+                        "contactNameError",
+                        "Please enter your name."
+                    );
+
+                    isValid = false;
+
+                }
+
+
+                // Email
+
+                const emailPattern =
+                    /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                if (!emailPattern.test(contactEmail.value.trim())) {
+
+                    showContactError(
+                        "contactEmailError",
+                        "Please enter a valid email address."
+                    );
+
+                    isValid = false;
+
+                }
+
+
+                // Optional Phone
+
+                if (contactPhone.value.trim()) {
+
+                    const phoneDigits =
+                        contactPhone.value.replace(/\D/g, "");
+
+                    if (
+                        phoneDigits.length < 7 ||
+                        phoneDigits.length > 15
+                    ) {
+
+                        showContactError(
+                            "contactPhoneError",
+                            "Please enter a valid phone number."
+                        );
+
+                        isValid = false;
+
+                    }
+
+                }
+
+
+                // Subject
+
+                if (!contactSubject.value) {
+
+                    showContactError(
+                        "contactSubjectError",
+                        "Please select a subject."
+                    );
+
+                    isValid = false;
+
+                }
+
+
+                // Message
+
+                if (contactMessage.value.trim().length < 10) {
+
+                    showContactError(
+                        "contactMessageError",
+                        "Please enter a message of at least 10 characters."
+                    );
+
+                    isValid = false;
+
+                }
+
+
+                return isValid;
+
+            }
+
+
+            if (contactForm) {
+
+                contactForm.addEventListener("submit", function (event) {
+
+                    event.preventDefault();
+
+
+                    if (!validateContactForm()) {
+
+                        const firstError = document.querySelector(
+                            ".contact-field-error:not(:empty)"
+                        );
+
+                        if (firstError) {
+
+                            firstError.scrollIntoView({
+                                behavior: "smooth",
+                                block: "center"
+                            });
+
+                        }
+
+                        return;
+
+                    }
+
+
+                    /*
+                       FRONTEND DEMO ONLY.
+
+                       The form is not connected to a server,
+                       database or email service.
+
+                       Later, this data can be sent to a
+                       backend API.
+                    */
+
+
+                    const messageData = {
+
+                        name: contactName.value.trim(),
+
+                        email: contactEmail.value.trim(),
+
+                        phone: contactPhone.value.trim(),
+
+                        subject: contactSubject.value,
+
+                        message: contactMessage.value.trim()
+
+                    };
+
+
+                    console.log(
+                        "Demo Contact Form Data:",
+                        messageData
+                    );
+
+
+                    contactForm.reset();
+
+                    contactSuccess.hidden = false;
+
+                    contactSuccess.scrollIntoView({
+                        behavior: "smooth",
+                        block: "center"
+                    });
+
+                });
+
+            }
+
+
+            /* =================================
+               04. FAQ ACCORDION
+            ================================== */
+
+            const faqButtons = document.querySelectorAll(
+                ".contact-faq-question"
+            );
+
+
+            faqButtons.forEach(function (button) {
+
+                button.addEventListener("click", function () {
+
+                    const answer = button.nextElementSibling;
+
+                    const isExpanded =
+                        button.getAttribute("aria-expanded") === "true";
+
+
+                    // Close other FAQ answers.
+
+                    faqButtons.forEach(function (otherButton) {
+
+                        if (otherButton !== button) {
+
+                            otherButton.setAttribute(
+                                "aria-expanded",
+                                "false"
+                            );
+
+                            otherButton.nextElementSibling.hidden = true;
+
+                        }
+
+                    });
+
+
+                    // Toggle current answer.
+
+                    button.setAttribute(
+                        "aria-expanded",
+                        String(!isExpanded)
+                    );
+
+                    answer.hidden = isExpanded;
+
+                });
+
+            });
+
+
+            /* =================================
+               05. COPYRIGHT YEAR
+            ================================== */
+
+            const copyrightYear =
+                document.getElementById("copyrightYear");
+
+            if (copyrightYear) {
+
+                copyrightYear.textContent =
+                    new Date().getFullYear();
+
+            }
+
+
+            console.log(
+                "The Mountain Nest Contact Page Loaded Successfully."
+            );
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

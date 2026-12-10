@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Room Details | The Mountain Nest</title>
+
+    <meta name="description"
+        content="Discover the comfortable and cozy rooms at The Mountain Nest, a peaceful mountain homestay.">
+
+<!-- Open Graph Metadata -->
+<meta property="og:title" content="Room Details | The Mountain Nest">
+<meta property="og:description" content="Discover the comfort, amenities and details of our mountain rooms. Find the perfect space for your peaceful getaway.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/rooms.css">
+
+    <script src="js/data.js" defer></script>
+    <script src="js/rooms.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-name">THE MOUNTAIN NEST</span>
+                <span class="logo-tagline">A STAY ABOVE THE ORDINARY</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html">Home</a>
+
+                <div class="nav-dropdown">
+
+                    <button class="dropdown-toggle" id="aboutToggle"
+                        aria-expanded="false">
+                        About <span class="dropdown-arrow">⌄</span>
+                    </button>
+
+                    <div class="dropdown-menu">
+                        <a href="about.html">Our Story</a>
+                        <a href="rooms.html">Rooms</a>
+                        <a href="gallery.html">Gallery</a>
+                    </div>
+
+                </div>
+
+                <a href="experiences.html">Experiences</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+
+                <a href="booking.html" class="btn btn-primary nav-book-btn">
+                    Book Your Stay
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Room Details Hero -->
+        <section class="room-details-hero">
+
+            <div class="room-details-hero-overlay"></div>
+
+            <div class="container room-details-hero-content">
+
+                <span class="section-eyebrow">THE MOUNTAIN NEST</span>
+
+                <h1 id="roomHeroTitle">Discover Your Room</h1>
+
+                <p id="roomHeroSubtitle">
+                    Find your perfect place to relax and reconnect with nature.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Breadcrumb -->
+        <div class="room-breadcrumb">
+            <div class="container">
+
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="rooms.html">Rooms</a>
+                <span>/</span>
+                <span id="breadcrumbRoomName">Room Details</span>
+
+            </div>
+        </div>
+
+
+        <!-- Room Details -->
+        <section class="section room-details-section">
+
+            <div class="container">
+
+                <div id="roomDetailsContent">
+
+                    <div class="room-loading">
+                        <p>Discovering your perfect stay...</p>
+                    </div>
+
+                </div>
+
+                <div id="roomNotFound" class="room-not-found" hidden>
+
+                    <span class="section-eyebrow">A LITTLE DETOUR</span>
+
+                    <h2>Room Not Found</h2>
+
+                    <p>
+                        Sorry, we couldn't find the room you are looking for.
+                        Please explore our available rooms.
+                    </p>
+
+                    <a href="rooms.html" class="btn btn-primary">
+                        Explore All Rooms
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Booking CTA -->
+        <section class="room-booking-cta">
+
+            <div class="room-booking-cta-overlay"></div>
+
+            <div class="container room-booking-cta-content">
+
+                <span class="section-eyebrow">YOUR MOUNTAIN ESCAPE</span>
+
+                <h2>A Beautiful Stay Awaits You</h2>
+
+                <p>
+                    Slow down, breathe in the mountain air, and make
+                    unforgettable memories at The Mountain Nest.
+                </p>
+
+                <a href="booking.html" class="btn btn-primary">
+                    Book Your Stay
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    THE MOUNTAIN NEST
+                </a>
+
+                <p>
+                    A cozy mountain retreat where nature, comfort,
+                    and warm hospitality come together.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="experiences.html">Experiences</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <p>Phone: +91 00000 00000</p>
+                <p>Email: hello@themountainnest.com</p>
+                <p>Location: The Mountains, India</p>
+
+            </div>
+
+        </div>
+
+
+<div class="demo-disclaimer">
+    <h4>Portfolio Demo Website</h4>
+
+    <p>
+        The Mountain Nest is a fictional homestay website
+        created for portfolio and demonstration purposes.
+        It does not represent a real business or accommodation service.
+    </p>
+
+    <p>
+        All images featured on this website are AI-generated
+        and are used for illustrative purposes only. They do
+        not depict actual properties or real-world locations.
+    </p>
+
+    <p>
+        Bookings and contact forms are for demonstration
+        purposes only. No real reservations or inquiries
+        are processed.
+    </p>
+</div>
+
+        <div class="container footer-bottom">
+
+            <p>
+                &copy; <span id="copyrightYear">2026</span>
+                The Mountain Nest. All Rights Reserved.
+            </p>
+
+            <p>Made with warmth in the mountains.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Main Navigation JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,580 @@
+
+/* =========================================
+   THE MOUNTAIN NEST
+   ROOM DETAILS PAGE STYLES
+========================================= */
+
+
+/* ---------- Room Details Hero ---------- */
+
+.room-details-hero {
+    position: relative;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(43, 33, 27, 0.55), rgba(43, 33, 27, 0.75)),
+        url("../image/05_Mountain_View_Room.jpg") center/cover no-repeat;
+    color: #F8F1E7;
+}
+
+.room-details-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(43, 33, 27, 0.15);
+}
+
+.room-details-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    padding: 80px 20px;
+}
+
+.room-details-hero .section-eyebrow {
+    color: #E9D9C3;
+    letter-spacing: 3px;
+}
+
+.room-details-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 18px 0;
+    color: #F8F1E7;
+}
+
+.room-details-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #F3E9D9;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ---------- Breadcrumb ---------- */
+
+.room-breadcrumb {
+    background: #E8D8C2;
+    padding: 17px 0;
+    border-bottom: 1px solid rgba(96, 70, 55, 0.15);
+}
+
+.room-breadcrumb .container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.room-breadcrumb a {
+    color: #604637;
+    transition: color 0.3s ease;
+}
+
+.room-breadcrumb a:hover {
+    color: #A17C5C;
+}
+
+.room-breadcrumb span {
+    color: #80654D;
+}
+
+.room-breadcrumb span:last-child {
+    color: #382820;
+    font-weight: 600;
+}
+
+
+/* ---------- Room Details Section ---------- */
+
+.room-details-section {
+    background: #E8D8C2;
+    padding: 85px 0;
+}
+
+.room-details-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(300px, 0.8fr);
+    gap: 45px;
+    align-items: start;
+}
+
+
+/* ---------- Room Gallery ---------- */
+
+.room-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.room-main-image {
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #DDC7A9;
+}
+
+.room-main-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.room-main-image:hover img {
+    transform: scale(1.03);
+}
+
+.room-thumbnail-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.room-thumbnail {
+    height: 105px;
+    overflow: hidden;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #DDC7A9;
+    transition: border-color 0.3s ease;
+}
+
+.room-thumbnail:hover,
+.room-thumbnail.active {
+    border-color: #A17C5C;
+}
+
+.room-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ---------- Room Information ---------- */
+
+.room-information {
+    padding: 10px 0;
+}
+
+.room-information .section-eyebrow {
+    color: #806044;
+    letter-spacing: 2px;
+}
+
+.room-information h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.25;
+    color: #382820;
+    margin: 12px 0 18px;
+    font-weight: 500;
+}
+
+.room-short-description {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #604637;
+    margin-bottom: 25px;
+}
+
+
+/* ---------- Room Quick Features ---------- */
+
+.room-quick-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 22px 0;
+    margin: 25px 0;
+    border-top: 1px solid rgba(96, 70, 55, 0.2);
+    border-bottom: 1px solid rgba(96, 70, 55, 0.2);
+}
+
+.room-quick-feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #604637;
+    font-size: 14px;
+}
+
+.room-feature-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #F0E3D0;
+    color: #806044;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.room-quick-feature strong {
+    display: block;
+    color: #382820;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+
+/* ---------- Room Price ---------- */
+
+.room-price {
+    margin: 25px 0;
+    padding: 20px;
+    background: #F0E3D0;
+    border-left: 4px solid #C5A46D;
+}
+
+.room-price-label {
+    display: block;
+    color: #806044;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.room-price-amount {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    color: #382820;
+    font-weight: 600;
+}
+
+.room-price-period {
+    color: #806044;
+    font-size: 14px;
+}
+
+
+/* ---------- Booking Button ---------- */
+
+.room-booking-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 25px;
+    background: #604637;
+    color: #F8F1E7;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border: 1px solid #604637;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.room-booking-button:hover {
+    background: #382820;
+    border-color: #382820;
+    color: #FFFFFF;
+}
+
+
+/* ---------- Room Full Description ---------- */
+
+.room-description-section {
+    margin-top: 65px;
+    padding-top: 45px;
+    border-top: 1px solid rgba(96, 70, 55, 0.2);
+}
+
+.room-description-section h3,
+.room-amenities-section h3,
+.room-policies-section h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #382820;
+    margin-bottom: 20px;
+}
+
+.room-description-section p {
+    color: #604637;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* ---------- Room Amenities ---------- */
+
+.room-amenities-section {
+    margin-top: 45px;
+}
+
+.room-amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.room-amenity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    background: #F0E3D0;
+    border: 1px solid rgba(96, 70, 55, 0.1);
+    color: #604637;
+    font-size: 14px;
+}
+
+.room-amenity-icon {
+    color: #A17C5C;
+    font-size: 18px;
+}
+
+
+/* ---------- Room Policies ---------- */
+
+.room-policies-section {
+    margin-top: 45px;
+}
+
+.room-policies-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.room-policy {
+    padding: 18px;
+    background: #DDC7A9;
+    border-radius: 3px;
+}
+
+.room-policy strong {
+    display: block;
+    color: #382820;
+    margin-bottom: 7px;
+}
+
+.room-policy p {
+    color: #604637;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ---------- Loading State ---------- */
+
+.room-loading {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #604637;
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+}
+
+
+/* ---------- Room Not Found ---------- */
+
+.room-not-found {
+    text-align: center;
+    padding: 70px 20px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.room-not-found[hidden] {
+    display: none;
+}
+
+.room-not-found h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    color: #382820;
+    margin: 15px 0;
+}
+
+.room-not-found p {
+    color: #604637;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* ---------- Room Booking CTA ---------- */
+
+.room-booking-cta {
+    position: relative;
+    min-height: 370px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        url("../image/15_Sunset_View.jpg") center/cover no-repeat;
+    color: #F8F1E7;
+}
+
+.room-booking-cta-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(43, 33, 27, 0.72);
+}
+
+.room-booking-cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    padding: 65px 20px;
+}
+
+.room-booking-cta-content .section-eyebrow {
+    color: #E9D9C3;
+    letter-spacing: 2px;
+}
+
+.room-booking-cta-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 500;
+    line-height: 1.3;
+    color: #F8F1E7;
+    margin: 15px 0;
+}
+
+.room-booking-cta-content p {
+    color: #F3E9D9;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* ---------- Responsive Design ---------- */
+
+@media (max-width: 900px) {
+
+    .room-details-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .room-main-image {
+        height: 420px;
+    }
+
+    .room-information {
+        padding-top: 10px;
+    }
+
+    .room-amenities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .room-details-hero {
+        min-height: 330px;
+    }
+
+    .room-details-hero-content {
+        padding: 65px 15px;
+    }
+
+    .room-details-hero p {
+        font-size: 15px;
+    }
+
+    .room-details-section {
+        padding: 55px 0;
+    }
+
+    .room-main-image {
+        height: 300px;
+    }
+
+    .room-thumbnail-gallery {
+        gap: 8px;
+    }
+
+    .room-thumbnail {
+        height: 75px;
+    }
+
+    .room-quick-features {
+        gap: 12px;
+    }
+
+    .room-quick-feature {
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .room-feature-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 15px;
+    }
+
+    .room-amenities-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .room-amenity {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+    .room-policies-list {
+        grid-template-columns: 1fr;
+    }
+
+    .room-description-section h3,
+    .room-amenities-section h3,
+    .room-policies-section h3 {
+        font-size: 24px;
+    }
+
+    .room-booking-cta {
+        min-height: 330px;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .room-thumbnail {
+        height: 60px;
+    }
+
+    .room-quick-features {
+        grid-template-columns: 1fr;
+    }
+
+    .room-amenities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .room-price-amount {
+        font-size: 27px;
+    }
+
+}

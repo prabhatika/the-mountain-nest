@@ -1,0 +1,973 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Our Rooms | The Mountain Nest</title>
+
+    <meta name="description"
+        content="Explore the comfortable and cozy rooms at The Mountain Nest. Find the perfect mountain stay for your next getaway.">
+
+    <meta name="theme-color" content="#382820">
+    
+<!-- Open Graph Metadata -->
+<meta property="og:title" content="Our Rooms | The Mountain Nest">
+<meta property="og:description" content="Explore our cozy mountain rooms, thoughtfully designed for comfort, relaxation and a peaceful stay in the hills.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+
+    <!-- =====================================
+         INTERNAL CSS - ROOMS PAGE
+    ====================================== -->
+
+    <style>
+
+        /* General */
+
+        .rooms-page {
+            background: #E8D8C2;
+            color: #382820;
+            min-height: 100vh;
+        }
+
+        .rooms-page * {
+            box-sizing: border-box;
+        }
+
+        .rooms-page a {
+            text-decoration: none;
+        }
+
+        .rooms-container {
+            width: min(1150px, 90%);
+            margin: 0 auto;
+        }
+
+
+        /* Page Hero */
+
+        .rooms-hero {
+            position: relative;
+            min-height: 390px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background:
+                linear-gradient(
+                    rgba(43, 33, 27, 0.55),
+                    rgba(43, 33, 27, 0.78)
+                ),
+                url("image/02_Homestay_Exterior.jpg")
+                center/cover no-repeat;
+        }
+
+        .rooms-hero-content {
+            max-width: 760px;
+            padding: 75px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .rooms-eyebrow {
+            display: inline-block;
+            color: #C5A46D;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .rooms-hero h1 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(38px, 6vw, 62px);
+            font-weight: 500;
+            line-height: 1.2;
+            color: #F8F1E7;
+            margin-bottom: 18px;
+        }
+
+        .rooms-hero p {
+            color: #F3E9D9;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+
+        /* Breadcrumb */
+
+        .rooms-breadcrumb {
+            background: #DDC7A9;
+            padding: 16px 0;
+            font-size: 13px;
+        }
+
+        .rooms-breadcrumb-inner {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .rooms-breadcrumb a {
+            color: #604637;
+        }
+
+        .rooms-breadcrumb a:hover {
+            color: #A17C5C;
+        }
+
+        .rooms-breadcrumb span {
+            color: #806044;
+        }
+
+
+        /* Introduction */
+
+        .rooms-intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 75px 0 45px;
+        }
+
+        .rooms-intro h2 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(30px, 4vw, 43px);
+            font-weight: 500;
+            color: #382820;
+            margin: 12px 0 18px;
+        }
+
+        .rooms-intro p {
+            color: #604637;
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+
+        /* Room Cards Grid */
+
+        .rooms-listing {
+            padding: 15px 0 90px;
+        }
+
+        .rooms-listing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 28px;
+        }
+
+
+        /* Individual Card */
+
+        .listing-room-card {
+            background: #F0E3D0;
+            border: 1px solid rgba(96, 70, 55, 0.12);
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .listing-room-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 35px rgba(43, 33, 27, 0.13);
+        }
+
+
+        /* Card Image */
+
+        .listing-room-image {
+            height: 245px;
+            overflow: hidden;
+            position: relative;
+            background: #DDC7A9;
+        }
+
+        .listing-room-image img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .listing-room-card:hover .listing-room-image img {
+            transform: scale(1.06);
+        }
+
+        .listing-room-label {
+            position: absolute;
+            left: 15px;
+            top: 15px;
+            background: #382820;
+            color: #F8F1E7;
+            padding: 8px 13px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+
+        /* Card Content */
+
+        .listing-room-content {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .listing-room-content h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 25px;
+            font-weight: 500;
+            color: #382820;
+            margin-bottom: 12px;
+        }
+
+        .listing-room-description {
+            color: #604637;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+
+        /* Room Features */
+
+        .listing-room-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 16px;
+            padding: 15px 0;
+            border-top: 1px solid rgba(96, 70, 55, 0.15);
+            border-bottom: 1px solid rgba(96, 70, 55, 0.15);
+            margin-bottom: 20px;
+        }
+
+        .listing-room-feature {
+            color: #604637;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .listing-room-feature span {
+            color: #A17C5C;
+            font-size: 15px;
+        }
+
+
+        /* Price */
+
+        .listing-room-price {
+            margin-top: auto;
+            margin-bottom: 20px;
+        }
+
+        .listing-room-price small {
+            display: block;
+            color: #806044;
+            font-size: 12px;
+            margin-bottom: 5px;
+        }
+
+        .listing-room-price strong {
+            font-family: "Playfair Display", serif;
+            font-size: 27px;
+            color: #382820;
+        }
+
+        .listing-room-price span {
+            color: #806044;
+            font-size: 13px;
+        }
+
+
+        /* Card Buttons */
+
+        .listing-room-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .listing-room-button {
+            min-height: 45px;
+            padding: 12px 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            border: 1px solid #604637;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        .listing-details-button {
+            background: transparent;
+            color: #604637;
+        }
+
+        .listing-details-button:hover {
+            background: #DDC7A9;
+        }
+
+        .listing-book-button {
+            background: #604637;
+            color: #F8F1E7;
+        }
+
+        .listing-book-button:hover {
+            background: #382820;
+            border-color: #382820;
+        }
+
+
+        /* Empty State */
+
+        .rooms-empty {
+            text-align: center;
+            padding: 50px 20px;
+            color: #604637;
+            grid-column: 1 / -1;
+        }
+
+        .rooms-empty h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .rooms-empty p {
+            line-height: 1.8;
+        }
+
+
+        /* Bottom CTA */
+
+        .rooms-bottom-cta {
+            position: relative;
+            background:
+                linear-gradient(
+                    rgba(43, 33, 27, 0.75),
+                    rgba(43, 33, 27, 0.75)
+                ),
+                url("image/15_Sunset_View.jpg")
+                center/cover no-repeat;
+            text-align: center;
+            padding: 85px 20px;
+        }
+
+        .rooms-bottom-cta h2 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(30px, 4vw, 45px);
+            font-weight: 500;
+            color: #F8F1E7;
+            margin: 12px 0 18px;
+        }
+
+        .rooms-bottom-cta p {
+            max-width: 620px;
+            margin: 0 auto 25px;
+            color: #F3E9D9;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .rooms-cta-button {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            padding: 14px 28px;
+            background: #C5A46D;
+            color: #382820;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        .rooms-cta-button:hover {
+            background: #E9D9C3;
+        }
+
+
+        /* Responsive */
+
+        @media (max-width: 950px) {
+
+            .rooms-listing-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 22px;
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            .rooms-hero {
+                min-height: 320px;
+            }
+
+            .rooms-hero-content {
+                padding: 60px 15px;
+            }
+
+            .rooms-intro {
+                padding: 55px 0 35px;
+            }
+
+            .rooms-listing {
+                padding-bottom: 60px;
+            }
+
+            .rooms-listing-grid {
+                grid-template-columns: 1fr;
+                max-width: 430px;
+                margin: 0 auto;
+            }
+
+            .listing-room-image {
+                height: 250px;
+            }
+
+            .rooms-bottom-cta {
+                padding: 65px 20px;
+            }
+
+        }
+
+
+        @media (max-width: 380px) {
+
+            .listing-room-content {
+                padding: 18px;
+            }
+
+            .listing-room-actions {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="rooms-page">
+
+<!-- =================================
+     HEADER & NAVIGATION
+================================== -->
+
+<header class="site-header">
+
+    <div class="container header-container">
+
+        <!-- Logo -->
+        <a href="index.html" class="logo" aria-label="The Mountain Nest home">
+
+            <span class="logo-icon">⌂</span>
+
+            <span class="logo-text">
+                <strong>The Mountain Nest</strong>
+                <small>HOMESTAY IN THE HILLS</small>
+            </span>
+
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mainNav">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- Navigation -->
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+
+            <a href="index.html" class="nav-link">
+                Home
+            </a>
+
+            <!-- About Dropdown -->
+            <div class="nav-dropdown">
+
+                <button
+                    class="dropdown-toggle active"
+                    id="aboutToggle"
+                    aria-expanded="false"
+                    aria-controls="aboutMenu">
+
+                    About
+                    <span aria-hidden="true">⌄</span>
+
+                </button>
+
+                <div class="dropdown-menu" id="aboutMenu">
+
+                    <a href="about.html#our-story">
+                        Our Story
+                    </a>
+
+                    <a href="rooms.html" class="active">
+                        Rooms
+                    </a>
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+                </div>
+
+            </div>
+
+            <a href="experiences.html" class="nav-link">
+                Experiences
+            </a>
+
+            <a href="booking.html" class="nav-link">
+                Booking
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                Contact
+            </a>
+
+            <!-- Header Booking Button -->
+            <a href="booking.html" class="btn header-book-btn">
+                Book Your Stay
+                <span>↗</span>
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+    <main>
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section class="rooms-hero">
+
+            <div class="rooms-hero-content">
+
+                <span class="rooms-eyebrow">
+                    YOUR COMFORTABLE MOUNTAIN ESCAPE
+                </span>
+
+                <h1>Our Rooms</h1>
+
+                <p>
+                    Thoughtfully designed spaces, warm hospitality,
+                    and beautiful surroundings. Find the perfect room
+                    for your mountain getaway.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BREADCRUMB
+        ====================================== -->
+
+        <div class="rooms-breadcrumb">
+
+            <div class="rooms-container rooms-breadcrumb-inner">
+
+                <a href="index.html">Home</a>
+
+                <span>/</span>
+
+                <span>Rooms</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================
+             INTRODUCTION
+        ====================================== -->
+
+        <section class="rooms-container">
+
+            <div class="rooms-intro">
+
+                <span class="rooms-eyebrow">
+                    STAY YOUR WAY
+                </span>
+
+                <h2>Find Your Perfect Room</h2>
+
+                <p>
+                    Whether you are travelling as a couple, with family,
+                    or simply looking for a peaceful escape, we have
+                    a comfortable space waiting for you.
+                    Explore our rooms and choose the one that feels
+                    just right.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ROOMS LISTING
+        ====================================== -->
+
+        <section class="rooms-listing">
+
+            <div class="rooms-container">
+
+                <div class="rooms-listing-grid" id="roomsListingGrid">
+
+                    <!-- Room Cards will be generated by JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BOTTOM CTA
+        ====================================== -->
+
+        <section class="rooms-bottom-cta">
+
+            <span class="rooms-eyebrow">
+                A LITTLE TIME FOR YOURSELF
+            </span>
+
+            <h2>Your Mountain Escape Awaits</h2>
+
+            <p>
+                Leave the everyday rush behind and enjoy a peaceful
+                stay surrounded by nature, comfort, and warm hospitality.
+            </p>
+
+            <a href="booking.html" class="rooms-cta-button">
+                Book Your Stay
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    THE MOUNTAIN NEST
+                </a>
+
+                <p>
+                    A cozy mountain retreat where nature, comfort,
+                    and warm hospitality come together.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="experiences.html">Experiences</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <p>Phone: +91 00000 00000</p>
+                <p>Email: hello@themountainnest.com</p>
+                <p>Location: The Mountains, India</p>
+
+            </div>
+
+        </div>
+
+
+<div class="demo-disclaimer">
+    <h4>Portfolio Demo Website</h4>
+
+    <p>
+        The Mountain Nest is a fictional homestay website
+        created for portfolio and demonstration purposes.
+        It does not represent a real business or accommodation service.
+    </p>
+
+    <p>
+        All images featured on this website are AI-generated
+        and are used for illustrative purposes only. They do
+        not depict actual properties or real-world locations.
+    </p>
+
+    <p>
+        Bookings and contact forms are for demonstration
+        purposes only. No real reservations or inquiries
+        are processed.
+    </p>
+</div>
+
+        <div class="container footer-bottom">
+
+            <p>
+                &copy; <span id="roomsCopyrightYear">2026</span>
+                The Mountain Nest. All Rights Reserved.
+            </p>
+
+            <p>Made with warmth in the mountains.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================
+         ROOM DATA
+    ====================================== -->
+
+    <script src="js/data.js"></script>
+
+
+    <!-- =====================================
+         INTERNAL JAVASCRIPT
+         ROOMS LISTING
+    ====================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const roomsListingGrid =
+                document.getElementById("roomsListingGrid");
+
+
+            // Update copyright year
+            const copyrightYear =
+                document.getElementById("roomsCopyrightYear");
+
+            if (copyrightYear) {
+                copyrightYear.textContent = new Date().getFullYear();
+            }
+
+
+            // Check whether room data is available
+            if (typeof roomsData === "undefined") {
+
+                roomsListingGrid.innerHTML = `
+                    <div class="rooms-empty">
+                        <h3>Something Went Wrong</h3>
+                        <p>
+                            We could not load our room information.
+                            Please try again later.
+                        </p>
+                    </div>
+                `;
+
+                return;
+            }
+
+
+            // Get all room information
+            const rooms = Object.values(roomsData);
+
+
+            // Check if rooms exist
+            if (rooms.length === 0) {
+
+                roomsListingGrid.innerHTML = `
+                    <div class="rooms-empty">
+                        <h3>No Rooms Available</h3>
+                        <p>
+                            We are currently updating our rooms.
+                            Please check back soon.
+                        </p>
+                    </div>
+                `;
+
+                return;
+            }
+
+
+            // Generate individual room cards
+            function generateRoomCard(room) {
+
+                return `
+
+                    <article class="listing-room-card">
+
+
+                        <!-- Room Image -->
+
+                        <div class="listing-room-image">
+
+                            <img
+                                src="${room.mainImage}"
+                                alt="${room.name}"
+                                loading="lazy">
+
+                            <span class="listing-room-label">
+                                The Mountain Nest
+                            </span>
+
+                        </div>
+
+
+                        <!-- Room Information -->
+
+                        <div class="listing-room-content">
+
+                            <h3>${room.name}</h3>
+
+                            <p class="listing-room-description">
+                                ${room.shortDescription}
+                            </p>
+
+
+                            <!-- Room Features -->
+
+                            <div class="listing-room-features">
+
+                                <div class="listing-room-feature">
+                                    <span>⌂</span>
+                                    ${room.size}
+                                </div>
+
+                                <div class="listing-room-feature">
+                                    <span>▣</span>
+                                    ${room.bed}
+                                </div>
+
+                                <div class="listing-room-feature">
+                                    <span>♙</span>
+                                    ${room.guests}
+                                </div>
+
+                            </div>
+
+
+                            <!-- Room Price -->
+
+                            <div class="listing-room-price">
+
+                                <small>Starting From</small>
+
+                                <strong>
+                                    ₹${room.price.toLocaleString("en-IN")}
+                                </strong>
+
+                                <span>/ ${room.period}</span>
+
+                            </div>
+
+
+                            <!-- Action Buttons -->
+
+                            <div class="listing-room-actions">
+
+                                <a
+                                    href="room-details.html?room=${encodeURIComponent(room.id)}"
+                                    class="listing-room-button listing-details-button">
+
+                                    View Details
+
+                                </a>
+
+                                <a
+                                    href="booking.html?room=${encodeURIComponent(room.id)}"
+                                    class="listing-room-button listing-book-button">
+
+                                    Book Now
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                `;
+
+            }
+
+
+            // Display all room cards
+            roomsListingGrid.innerHTML = rooms
+                .map(generateRoomCard)
+                .join("");
+
+        });
+
+    </script>
+
+
+    <!-- Existing Main Website JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

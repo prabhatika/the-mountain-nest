@@ -1,0 +1,1088 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>Experiences | The Mountain Nest</title>
+
+    <meta name="description"
+        content="Discover nature walks, local sightseeing, bonfire evenings, village life, bird watching and tea garden visits at The Mountain Nest.">
+
+<!-- Open Graph Metadata -->
+<meta property="og:title" content="Experiences | The Mountain Nest">
+<meta property="og:description" content="Explore memorable mountain experiences, from scenic walks and nature escapes to peaceful moments surrounded by the beauty of the hills.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <style>
+
+        /* =====================================
+           EXPERIENCES PAGE
+        ===================================== */
+
+        .experience-hero {
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            text-align: center;
+            color: #F8F1E7;
+
+            background:
+                linear-gradient(
+                    rgba(32, 23, 17, 0.55),
+                    rgba(32, 23, 17, 0.72)
+                ),
+                url("image/04_Mountain_Landscape.jpg")
+                center/cover no-repeat;
+        }
+
+        .experience-hero-content {
+            width: 100%;
+            padding: 90px 20px;
+        }
+
+        .experience-hero-content span {
+            display: block;
+            color: #E9D9C3;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 18px;
+        }
+
+        .experience-hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            color: #F8F1E7;
+            font-size: clamp(40px, 6vw, 68px);
+            margin-bottom: 18px;
+        }
+
+        .experience-hero-content p {
+            max-width: 650px;
+            margin: auto;
+            color: #F0E3D0;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+
+        /* BREADCRUMB */
+
+        .experience-breadcrumb {
+            background: #2B211B;
+            padding: 15px 0;
+            color: #E9D9C3;
+            font-size: 13px;
+        }
+
+        .experience-breadcrumb a {
+            color: #C5A46D;
+            text-decoration: none;
+        }
+
+
+        /* INTRODUCTION */
+
+        .experience-intro {
+            background: #E8D8C2;
+            padding: 85px 0;
+            text-align: center;
+        }
+
+        .experience-intro-content {
+            max-width: 760px;
+            margin: auto;
+        }
+
+        .experience-intro-content span {
+            color: #8A6749;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .experience-intro-content h2 {
+            font-family: 'Playfair Display', serif;
+            color: #382820;
+            font-size: clamp(30px, 4vw, 44px);
+            margin: 15px 0 20px;
+        }
+
+        .experience-intro-content p {
+            color: #604637;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+
+        /* EXPERIENCE DETAILS */
+
+        .experience-details-section {
+            background: #DDC7A9;
+            padding: 85px 0;
+        }
+
+        .experience-section-heading {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 65px;
+        }
+
+        .experience-section-heading span {
+            color: #8A6749;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .experience-section-heading h2 {
+            font-family: 'Playfair Display', serif;
+            color: #382820;
+            font-size: clamp(30px, 4vw, 43px);
+            margin: 15px 0;
+        }
+
+        .experience-section-heading p {
+            color: #604637;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+
+        /* EACH EXPERIENCE ROW */
+
+        .experience-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 55px;
+
+            margin-bottom: 75px;
+            padding: 25px;
+
+            background: #F0E3D0;
+            box-shadow: 0 10px 28px rgba(43, 33, 27, 0.09);
+        }
+
+        .experience-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .experience-item.reverse .experience-item-image {
+            order: 2;
+        }
+
+        .experience-item.reverse .experience-item-content {
+            order: 1;
+        }
+
+
+        /* EXPERIENCE IMAGE */
+
+        .experience-item-image {
+            width: 100%;
+            height: 390px;
+            overflow: hidden;
+        }
+
+        .experience-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .experience-item:hover .experience-item-image img {
+            transform: scale(1.05);
+        }
+
+
+        /* EXPERIENCE TEXT */
+
+        .experience-item-content {
+            padding: 20px 15px;
+        }
+
+        .experience-number {
+            display: inline-block;
+            color: #A17C5C;
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            margin-bottom: 17px;
+            letter-spacing: 2px;
+        }
+
+        .experience-item-content h3 {
+            font-family: 'Playfair Display', serif;
+            color: #382820;
+            font-size: clamp(25px, 3vw, 34px);
+            line-height: 1.3;
+            margin-bottom: 18px;
+        }
+
+        .experience-item-content p {
+            color: #604637;
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 15px;
+        }
+
+        .experience-highlights {
+            margin-top: 20px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(96, 70, 55, 0.2);
+        }
+
+        .experience-highlights span {
+            display: block;
+            color: #8A6749;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .experience-highlights p {
+            color: #604637;
+            font-size: 13px;
+            margin: 0;
+        }
+
+
+        /* QUOTE SECTION */
+
+        .experience-quote {
+            background: #2B211B;
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+        .experience-quote-content {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .experience-quote-content .quote-mark {
+            color: #C5A46D;
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            line-height: 1;
+        }
+
+        .experience-quote-content h2 {
+            color: #F8F1E7;
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(25px, 4vw, 36px);
+            line-height: 1.5;
+            margin: 15px 0;
+        }
+
+        .experience-quote-content p {
+            color: #C5A46D;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+
+        /* CTA */
+
+        .experience-cta {
+            padding: 90px 20px;
+            text-align: center;
+            color: #F8F1E7;
+
+            background:
+                linear-gradient(
+                    rgba(32, 23, 17, 0.72),
+                    rgba(32, 23, 17, 0.78)
+                ),
+                url("image/15_Sunset_View.jpg")
+                center/cover no-repeat;
+        }
+
+        .experience-cta-content {
+            max-width: 720px;
+            margin: auto;
+        }
+
+        .experience-cta h2 {
+            font-family: 'Playfair Display', serif;
+            color: #F8F1E7;
+            font-size: clamp(30px, 4vw, 44px);
+            margin-bottom: 18px;
+        }
+
+        .experience-cta p {
+            color: #E9D9C3;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 28px;
+        }
+
+        .experience-cta .btn {
+            display: inline-block;
+            text-decoration: none;
+            margin: 5px;
+        }
+
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .experience-item {
+                gap: 30px;
+                padding: 18px;
+            }
+
+            .experience-item-image {
+                height: 330px;
+            }
+
+            .experience-item-content {
+                padding: 10px;
+            }
+
+        }
+
+
+        @media (max-width: 700px) {
+
+            .experience-hero {
+                min-height: 360px;
+            }
+
+            .experience-intro,
+            .experience-details-section {
+                padding: 65px 0;
+            }
+
+            .experience-section-heading {
+                margin-bottom: 40px;
+            }
+
+            .experience-item {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                margin-bottom: 35px;
+                padding: 15px;
+            }
+
+            .experience-item.reverse .experience-item-image,
+            .experience-item.reverse .experience-item-content {
+                order: initial;
+            }
+
+            .experience-item-image {
+                height: 280px;
+            }
+
+            .experience-item-content {
+                padding: 15px 8px 10px;
+            }
+
+            .experience-item-content h3 {
+                font-size: 27px;
+            }
+
+            .experience-cta {
+                padding: 70px 20px;
+            }
+
+        }
+
+
+        @media (max-width: 400px) {
+
+            .experience-hero-content {
+                padding: 70px 15px;
+            }
+
+            .experience-hero-content p {
+                font-size: 14px;
+            }
+
+            .experience-item-image {
+                height: 230px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+           
+<!-- Logo -->
+<a href="index.html" class="logo" aria-label="The Mountain Nest home">
+
+    <span class="logo-icon">⌂</span>
+
+    <span class="logo-text">
+        <strong>The Mountain Nest</strong>
+        <small>HOMESTAY IN THE HILLS</small>
+    </span>
+
+</a>
+
+
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html" class="nav-link">
+                    Home
+                </a>
+
+
+                <div class="nav-dropdown">
+
+                    <button class="dropdown-toggle"
+                            id="aboutToggle"
+                            aria-expanded="false">
+                        About <span>⌄</span>
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <a href="about.html">
+                            Our Story
+                        </a>
+
+                        <a href="rooms.html">
+                            Rooms
+                        </a>
+
+                        <a href="gallery.html">
+                            Gallery
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <a href="experiences.html" class="nav-link">
+                    Experiences
+                </a>
+
+
+                <a href="booking.html" class="nav-link">
+                    Booking
+                </a>
+
+
+                <a href="contact.html" class="nav-link">
+                    Contact
+                </a>
+
+
+                <a href="booking.html" class="btn header-book-btn">
+                    Book Your Stay
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+
+        <!-- HERO -->
+
+        <section class="experience-hero">
+
+            <div class="container experience-hero-content">
+
+                <span>✦ Discover The Beauty Around You</span>
+
+                <h1>Our Experiences</h1>
+
+                <p>
+                    Take your time, explore your surroundings
+                    and enjoy the little things that make
+                    a mountain getaway special.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BREADCRUMB -->
+
+        <div class="experience-breadcrumb">
+
+            <div class="container">
+
+                <a href="index.html">Home</a>
+
+                <span> / </span>
+
+                <span>Experiences</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="experience-intro">
+
+            <div class="container experience-intro-content">
+
+                <span>More Than Just A Stay</span>
+
+                <h2>Explore More, Experience More</h2>
+
+                <p>
+                    A mountain holiday is about more than beautiful
+                    views. It is about taking a quiet walk, discovering
+                    a new place, enjoying a warm evening and experiencing
+                    life at a slower pace.
+
+                    At The Mountain Nest, every little experience
+                    can become a special memory.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCE DETAILS -->
+
+        <section class="experience-details-section">
+
+            <div class="container">
+
+
+                <div class="experience-section-heading">
+
+                    <span>Discover The Possibilities</span>
+
+                    <h2>Experiences to Remember</h2>
+
+                    <p>
+                        From peaceful mornings in nature to cozy
+                        evenings under the stars, discover different
+                        ways to make your mountain getaway memorable.
+                    </p>
+
+                </div>
+
+
+                <!-- 01 NATURE WALKS -->
+
+                <article class="experience-item">
+
+                    <div class="experience-item-image">
+
+                        <img
+                            src="image/08_Nature_Walks.jpg"
+                            alt="Walking along a peaceful mountain forest trail"
+                            loading="lazy">
+
+                    </div>
+
+
+                    <div class="experience-item-content">
+
+                        <span class="experience-number">01 / EXPLORE NATURE</span>
+
+                        <h3>Nature Walks</h3>
+
+                        <p>
+                            Leave the noise of everyday life behind
+                            and enjoy the peaceful beauty of the
+                            natural surroundings.
+
+                            Walk along quiet forest paths, breathe
+                            in the fresh mountain air and listen
+                            to the sounds of birds and rustling leaves.
+                        </p>
+
+                        <p>
+                            Whether you prefer a gentle morning stroll
+                            or a longer walk through the greenery,
+                            nature offers a refreshing way to slow down
+                            and reconnect with yourself.
+                        </p>
+
+                        <div class="experience-highlights">
+
+                            <span>What You Can Enjoy</span>
+
+                            <p>
+                                Forest trails • Fresh mountain air •
+                                Scenic views • Peaceful surroundings
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 02 LOCAL SIGHTSEEING -->
+
+                <article class="experience-item reverse">
+
+                    <div class="experience-item-image">
+
+                        <img
+                            src="image/09_Local_Sightseeing.jpg"
+                            alt="Beautiful mountain village and surrounding landscape"
+                            loading="lazy">
+
+                    </div>
+
+
+                    <div class="experience-item-content">
+
+                        <span class="experience-number">02 / EXPLORE PLACES</span>
+
+                        <h3>Local Sightseeing</h3>
+
+                        <p>
+                            Every mountain destination has its own
+                            beautiful corners waiting to be discovered.
+
+                            Explore nearby viewpoints, charming
+                            settlements and scenic locations that
+                            reveal the character of the region.
+                        </p>
+
+                        <p>
+                            Take photographs, enjoy the changing
+                            landscapes and discover places that
+                            you might otherwise miss.
+
+                            It is a wonderful way to make your trip
+                            more memorable.
+                        </p>
+
+                        <div class="experience-highlights">
+
+                            <span>What You Can Enjoy</span>
+
+                            <p>
+                                Scenic viewpoints • Local attractions •
+                                Photography • Mountain landscapes
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 03 BONFIRE -->
+
+                <article class="experience-item">
+
+                    <div class="experience-item-image">
+
+                        <img
+                            src="image/10_Bonfire.jpg"
+                            alt="Warm bonfire gathering during a mountain evening"
+                            loading="lazy">
+
+                    </div>
+
+
+                    <div class="experience-item-content">
+
+                        <span class="experience-number">03 / ENJOY THE EVENING</span>
+
+                        <h3>Bonfire Evenings</h3>
+
+                        <p>
+                            As the evening gets cooler, gather around
+                            a warm bonfire and enjoy a different
+                            kind of mountain experience.
+
+                            The gentle warmth of the fire, the quiet
+                            surroundings and the open night sky
+                            create a cozy atmosphere.
+                        </p>
+
+                        <p>
+                            Spend time talking with family and friends,
+                            share stories, enjoy a relaxed evening
+                            and create memories that make a holiday
+                            feel truly special.
+                        </p>
+
+                        <div class="experience-highlights">
+
+                            <span>What You Can Enjoy</span>
+
+                            <p>
+                                Cozy evenings • Conversations •
+                                Relaxation • Time with loved ones
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 04 VILLAGE LIFE -->
+
+                <article class="experience-item reverse">
+
+                    <div class="experience-item-image">
+
+                        <img
+                            src="image/11_Village_Life.jpg"
+                            alt="Traditional mountain village and local lifestyle"
+                            loading="lazy">
+
+                    </div>
+
+
+                    <div class="experience-item-content">
+
+                        <span class="experience-number">04 / DISCOVER CULTURE</span>
+
+                        <h3>Village Life</h3>
+
+                        <p>
+                            Discover the simple charm of mountain
+                            communities and experience a slower
+                            rhythm of everyday life.
+
+                            Observe traditional homes, local
+                            surroundings and the little details
+                            that make village life unique.
+                        </p>
+
+                        <p>
+                            A village visit can offer a different
+                            perspective on the destination.
+
+                            It is an opportunity to appreciate
+                            local traditions, everyday routines
+                            and the warmth of community life.
+                        </p>
+
+                        <div class="experience-highlights">
+
+                            <span>What You Can Enjoy</span>
+
+                            <p>
+                                Local culture • Traditional homes •
+                                Village walks • Everyday life
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 05 BIRD WATCHING -->
+
+                <article class="experience-item">
+
+                    <div class="experience-item-image">
+
+                        <img
+                            src="image/12_Bird_Watching.jpg"
+                            alt="Colorful bird resting in a natural green environment"
+                            loading="lazy">
+
+                    </div>
+
+
+                    <div class="experience-item-content">
+
+                        <span class="experience-number">05 / CONNECT WITH WILDLIFE</span>
+
+                        <h3>Bird Watching</h3>
+
+                        <p>
+                            For those who enjoy nature and wildlife,
+                            bird watching can be a peaceful and
+                            rewarding experience.
+
+                            Spend a quiet morning observing birds
+                            in their natural surroundings and
+                            appreciate their colours, calls and movements.
+                        </p>
+
+                        <p>
+                            You do not need to be an expert.
+                            Sometimes all you need is patience,
+                            a little curiosity and the willingness
+                            to notice the small wonders around you.
+                        </p>
+
+                        <div class="experience-highlights">
+
+                            <span>What You Can Enjoy</span>
+
+                            <p>
+                                Bird calls • Nature observation •
+                                Photography • Quiet mornings
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 06 TEA GARDEN -->
+
+                <article class="experience-item reverse">
+
+                    <div class="experience-item-image">
+
+                        <img
+                            src="image/13_Tea_Garden.jpg"
+                            alt="Beautiful green tea garden across a mountain landscape"
+                            loading="lazy">
+
+                    </div>
+
+
+                    <div class="experience-item-content">
+
+                        <span class="experience-number">06 / DISCOVER THE LANDSCAPE</span>
+
+                        <h3>Tea Garden Visits</h3>
+
+                        <p>
+                            Explore the beauty of green tea gardens
+                            spread across the rolling mountain slopes.
+
+                            The neat rows of tea bushes, fresh greenery
+                            and scenic surroundings create wonderful
+                            opportunities to enjoy nature.
+                        </p>
+
+                        <p>
+                            Take a leisurely walk, capture beautiful
+                            photographs and learn about the charm
+                            of tea-growing landscapes.
+
+                            It is an experience that combines
+                            relaxation with discovery.
+                        </p>
+
+                        <div class="experience-highlights">
+
+                            <span>What You Can Enjoy</span>
+
+                            <p>
+                                Green landscapes • Photography •
+                                Scenic walks • Tea garden views
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- QUOTE -->
+
+        <section class="experience-quote">
+
+            <div class="experience-quote-content">
+
+                <div class="quote-mark">“</div>
+
+                <h2>
+                    Sometimes the most beautiful memories
+                    are made in the simplest moments.
+                </h2>
+
+                <p>
+                    Find Your Mountain Moment
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA -->
+
+        <section class="experience-cta">
+
+            <div class="experience-cta-content">
+
+                <h2>Make Your Stay Special</h2>
+
+                <p>
+                    Your next mountain escape is waiting.
+                    Find a cozy room, explore beautiful surroundings
+                    and create memories that stay with you.
+                </p>
+
+                <a href="rooms.html" class="btn hero-primary-btn">
+                    Explore Our Rooms
+                </a>
+
+                <a href="booking.html" class="btn hero-secondary-btn">
+                    Book Your Stay
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo footer-logo">
+
+                    <span class="logo-icon">⌂</span>
+
+                    <span class="logo-text">
+                        <strong>The Mountain Nest</strong>
+                        <small>Homestay</small>
+                    </span>
+
+                </a>
+
+                <p>
+                    Stay • Explore • Experience
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="experiences.html">Experiences</a>
+                <a href="booking.html">Booking</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Get in Touch</h3>
+
+                <p>Phone: +91 98765 43210</p>
+
+                <p>Email: stay@themountainnest.com</p>
+
+                <p>Location: Mountain Region, India</p>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="YouTube">YouTube</a>
+
+            </div>
+
+
+        </div>
+
+
+<div class="demo-disclaimer">
+    <h4>Portfolio Demo Website</h4>
+
+    <p>
+        The Mountain Nest is a fictional homestay website
+        created for portfolio and demonstration purposes.
+        It does not represent a real business or accommodation service.
+    </p>
+
+    <p>
+        All images featured on this website are AI-generated
+        and are used for illustrative purposes only. They do
+        not depict actual properties or real-world locations.
+    </p>
+
+</div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 The Mountain Nest Homestay.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
